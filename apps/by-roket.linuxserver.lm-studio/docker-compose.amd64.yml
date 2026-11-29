@@ -1,7 +1,7 @@
 name: linuxserver-lm-studio
 services:
   lm-studio:
-    image: linuxserver/lm-studio:version-2026-11-20@sha256:6abb233a4e5f3302637ca5810efc120f77c65fc904dd3cb17420c5bfd475db8d
+    image: linuxserver/lm-studio:version-2026-11-27@sha256:791d4ad43ce37b50fc40c4562f809440459f664544fdaf682fae738c7d327fd5
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Lm studio（LinuxServer.io）
   id: by-roket.linuxserver.lm-studio
   port_map: '3000'
-  version: version-2026-11-20
+  version: version-2026-11-27
   index: /
