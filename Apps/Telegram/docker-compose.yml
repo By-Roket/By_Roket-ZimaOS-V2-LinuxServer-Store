@@ -1,7 +1,7 @@
 name: linuxserver-telegram
 services:
   telegram:
-    image: linuxserver/telegram:7.4.6
+    image: linuxserver/telegram:7.4.7
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -144,5 +144,5 @@ x-casaos:
   category: Productivity
   id: by-roket.linuxserver.telegram
   port_map: '3000'
-  version: 7.4.6
+  version: 7.4.7
   index: /
