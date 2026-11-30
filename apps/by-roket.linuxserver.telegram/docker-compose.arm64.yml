@@ -1,7 +1,7 @@
 name: linuxserver-telegram
 services:
   telegram:
-    image: linuxserver/telegram:7.4.6@sha256:a5aaa629657ee06a14a234c9886b40b9ff1389c097d24a0880fea9490b521600
+    image: linuxserver/telegram:7.4.7@sha256:51abdd5e5204a6fdbac7da98e39d77eec6b36682558f0986bfa96229c1ceb674
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Telegram（LinuxServer.io）
   id: by-roket.linuxserver.telegram
   port_map: '3000'
-  version: 7.4.6
+  version: 7.4.7
   index: /
