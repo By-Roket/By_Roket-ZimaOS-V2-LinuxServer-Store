@@ -12,13 +12,13 @@
   "title": "Rpcs3 (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.rpcs3",
-  "version": "version-build-3707d20f22124ab1b43098b1561754fb84436561",
+  "version": "version-build-999876cf23b3d20f0670eaf032a50b447ce6f903",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1020410084,
-    "arm64": 971003463
+    "amd64": 1020886998,
+    "arm64": 971952774
   }
 }

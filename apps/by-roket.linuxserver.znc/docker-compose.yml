@@ -1,7 +1,7 @@
 name: linuxserver-znc
 services:
   znc:
-    image: linuxserver/znc:1.10.3
+    image: linuxserver/znc:1.11.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Znc（LinuxServer.io）
   id: by-roket.linuxserver.znc
   port_map: '6501'
-  version: 1.10.3
+  version: 1.11.0
   index: /

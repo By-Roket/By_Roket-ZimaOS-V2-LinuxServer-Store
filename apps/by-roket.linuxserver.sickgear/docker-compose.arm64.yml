@@ -1,7 +1,7 @@
 name: linuxserver-sickgear
 services:
   sickgear:
-    image: linuxserver/sickgear:3.37.1@sha256:039b631b86d6e9a40e777be805353e9610dc87c91d4596b5872a79e7b348845d
+    image: linuxserver/sickgear:3.37.4@sha256:532c4153fca4f2333402cc4ad614aa32472ab0c996887b67ae9601b6ecc17099
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Sickgear（LinuxServer.io）
   id: by-roket.linuxserver.sickgear
   port_map: '8081'
-  version: 3.37.1
+  version: 3.37.4
   index: /

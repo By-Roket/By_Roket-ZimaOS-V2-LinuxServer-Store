@@ -11,12 +11,12 @@
   "title": "Modrinth (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.modrinth",
-  "version": "0.23.5",
+  "version": "0.23.6",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1025419506
+    "amd64": 1015558581
   }
 }
