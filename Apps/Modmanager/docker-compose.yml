@@ -1,7 +1,7 @@
 name: linuxserver-modmanager
 services:
   modmanager:
-    image: linuxserver/modmanager:version-f1ed0aaa
+    image: linuxserver/modmanager:version-2b66ac75
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -172,5 +172,5 @@ x-casaos:
   category: Developer
   id: by-roket.linuxserver.modmanager
   port_map: '80'
-  version: version-f1ed0aaa
+  version: version-2b66ac75
   index: /
