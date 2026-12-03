@@ -12,13 +12,13 @@
   "title": "Gimp (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.gimp",
-  "version": "version-d450b291",
+  "version": "version-b9079448",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1035245842,
-    "arm64": 988389408
+    "amd64": 1035170961,
+    "arm64": 987832494
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-luanti
 services:
   luanti:
-    image: linuxserver/luanti:5.18.0@sha256:f92435329264a3d8b9f440453bdb590eaa0de4af7fe1fc985807350e6b050de5
+    image: linuxserver/luanti:5.18.1@sha256:a8101fe8cd6f804b385990267cef2525cd97c7bc383a2bc4f1414041c80fbbc9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -50,5 +50,5 @@ x-casaos:
     zh_TW: Luanti（LinuxServer.io）
   id: by-roket.linuxserver.luanti
   port_map: '30000'
-  version: 5.18.0
+  version: 5.18.1
   index: /

@@ -1,7 +1,7 @@
 name: linuxserver-plex
 services:
   plex:
-    image: linuxserver/plex:1.43.5
+    image: linuxserver/plex:1.43.6
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -57,5 +57,5 @@ x-casaos:
     zh_TW: Plex（LinuxServer.io）
   id: by-roket.linuxserver.plex
   port_map: '80'
-  version: 1.43.5
+  version: 1.43.6
   index: /
