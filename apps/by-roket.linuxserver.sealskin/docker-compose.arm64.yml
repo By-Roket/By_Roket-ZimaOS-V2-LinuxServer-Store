@@ -1,7 +1,7 @@
 name: linuxserver-sealskin
 services:
   sealskin:
-    image: linuxserver/sealskin:0.5.2@sha256:b023b8cda9ad0cf7147c1672582822e75db69f7030b660e7d867789f6634c068
+    image: linuxserver/sealskin:0.5.3@sha256:a3007c467cfaa3a2aca3cf537b158b6ecc6a775b4ec372a7a91d74e552cf8dc4
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -62,5 +62,5 @@ x-casaos:
     zh_TW: Sealskin（LinuxServer.io）
   id: by-roket.linuxserver.sealskin
   port_map: '8000'
-  version: 0.5.2
+  version: 0.5.3
   index: /
