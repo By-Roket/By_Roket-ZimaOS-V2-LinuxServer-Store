@@ -1,7 +1,7 @@
 name: linuxserver-azahar
 services:
   azahar:
-    image: linuxserver/azahar:12126.1.2
+    image: linuxserver/azahar:2127.1.20261204
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -127,5 +127,5 @@ x-casaos:
   category: Others
   id: by-roket.linuxserver.azahar
   port_map: '3000'
-  version: 12126.1.2
+  version: 2127.1.20261204
   index: /
