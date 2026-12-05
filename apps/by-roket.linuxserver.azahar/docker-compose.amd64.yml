@@ -1,7 +1,7 @@
 name: linuxserver-azahar
 services:
   azahar:
-    image: linuxserver/azahar:12126.1.2@sha256:eb586fc0bb80b4708efc807ac0041d4ac19046f55f564df8c3f8396aeb48647d
+    image: linuxserver/azahar:2127.1.20261204@sha256:fb0467fbedb3bc6927085666463ad618c6569045d89c23c3df0ddec1cf506398
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Azahar（LinuxServer.io）
   id: by-roket.linuxserver.azahar
   port_map: '3000'
-  version: 12126.1.2
+  version: 2127.1.20261204
   index: /

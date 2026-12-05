@@ -1,7 +1,7 @@
 name: linuxserver-librewolf
 services:
   librewolf:
-    image: linuxserver/librewolf:160.0.1@sha256:763bef66faf69673a72c8f1c9568a14c5b044633bfcb3ed2a15aa713cfc34ba2
+    image: linuxserver/librewolf:161.0.1@sha256:a12aa04ea2b1b5a6a2a29197b3c17dec0188db41d47fe20542da68df138b409b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Librewolf（LinuxServer.io）
   id: by-roket.linuxserver.librewolf
   port_map: '3000'
-  version: 160.0.1
+  version: 161.0.1
   index: /
