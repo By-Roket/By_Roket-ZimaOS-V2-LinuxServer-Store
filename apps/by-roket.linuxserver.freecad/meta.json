@@ -12,13 +12,13 @@
   "title": "Freecad (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.freecad",
-  "version": "1.1.4",
+  "version": "26.3.20261204",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1919637036,
-    "arm64": 1803288597
+    "amd64": 1406262879,
+    "arm64": 1304995271
   }
 }

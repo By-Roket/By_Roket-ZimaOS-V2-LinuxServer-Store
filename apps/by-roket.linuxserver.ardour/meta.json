@@ -12,13 +12,13 @@
   "title": "Ardour (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.ardour",
-  "version": "version-2026-11-27",
+  "version": "version-2026-12-04",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1312844709,
-    "arm64": 1359669811
+    "amd64": 1053771916,
+    "arm64": 1113355892
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-piper
 services:
   piper:
-    image: linuxserver/piper:2.5.4@sha256:7144b29e3800454834a7f9a388dfe10e7fb2f7921c30d0d9377a235591f762e9
+    image: linuxserver/piper:2.5.5@sha256:25923d86f0e806953b5998bdf22e82c2ee82d3cb16b0c10e875708bbe417b5ec
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,5 +56,5 @@ x-casaos:
     zh_TW: Piper（LinuxServer.io）
   id: by-roket.linuxserver.piper
   port_map: '10200'
-  version: 2.5.4
+  version: 2.5.5
   index: /

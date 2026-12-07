@@ -1,7 +1,7 @@
 name: linuxserver-helium
 services:
   helium:
-    image: linuxserver/helium:0.22.6@sha256:ae66cd7cf2509088296797f6227d18f6fc1cac0c52460cfbce1ca9d5f944105f
+    image: linuxserver/helium:0.22.7@sha256:15e3341a306e784a1f08f235c4676ea6ee518e074bcbbb872b2468a86ea60546
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Helium（LinuxServer.io）
   id: by-roket.linuxserver.helium
   port_map: '3000'
-  version: 0.22.6
+  version: 0.22.7
   index: /

@@ -12,13 +12,13 @@
   "title": "Zotero (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.zotero",
-  "version": "10.0.8",
+  "version": "10.0.10",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1259296205,
-    "arm64": 1201716432
+    "amd64": 863813868,
+    "arm64": 837556493
   }
 }

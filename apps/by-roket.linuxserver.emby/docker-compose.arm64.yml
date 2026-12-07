@@ -1,7 +1,7 @@
 name: linuxserver-emby
 services:
   emby:
-    image: linuxserver/emby:4.10.2@sha256:752750984e60ea6e2acaf4f6a0390baefa6d8538d7db5940a648f9738bdaf514
+    image: linuxserver/emby:4.10.3@sha256:92c40377d005c1fbfdda9f43ea2c70b7a2c80b37d340f4d9e54820fe5cf8d90f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -60,6 +60,6 @@ x-casaos:
     zh_CN: Emby（LinuxServer.io）
     zh_TW: Emby（LinuxServer.io）
   id: by-roket.linuxserver.emby
-  version: 4.10.2
+  version: 4.10.3
   index: /
   port_map: '8096'

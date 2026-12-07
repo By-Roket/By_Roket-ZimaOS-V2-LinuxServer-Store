@@ -1,7 +1,7 @@
 name: linuxserver-dogwalk
 services:
   dogwalk:
-    image: linuxserver/dogwalk:version-5053a4e9
+    image: linuxserver/dogwalk:version-9b321104
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Dogwalk（LinuxServer.io）
   id: by-roket.linuxserver.dogwalk
   port_map: '3000'
-  version: version-5053a4e9
+  version: version-9b321104
   index: /

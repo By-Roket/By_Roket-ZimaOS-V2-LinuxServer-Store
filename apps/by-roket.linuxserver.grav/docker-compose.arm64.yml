@@ -1,7 +1,7 @@
 name: linuxserver-grav
 services:
   grav:
-    image: linuxserver/grav:2.2.37@sha256:eeff1be8e4122e636d744d9dd148ae0fa3a8979b4be1ac5bd7e5b64757c8e369
+    image: linuxserver/grav:2.2.40@sha256:dc7a0977603cd526b3dc4d53167142095257f8389f91c36b8a6fc4315fdd92f9
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Grav（LinuxServer.io）
   id: by-roket.linuxserver.grav
   port_map: '80'
-  version: 2.2.37
+  version: 2.2.40
   index: /

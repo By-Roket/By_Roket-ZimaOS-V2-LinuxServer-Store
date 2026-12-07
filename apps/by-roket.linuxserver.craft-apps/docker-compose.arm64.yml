@@ -1,7 +1,7 @@
 name: linuxserver-craft-apps
 services:
   craft-apps:
-    image: linuxserver/craft-apps:0.23.1@sha256:23cc7db1cc2aa68dc0de5f27270fa97d32f69b61836530081a2028ed479238de
+    image: linuxserver/craft-apps:0.24.1@sha256:833aee1a2fa1c35b40094df47499ec35313d5711d4bbbad47fef856582dd85ab
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -26,5 +26,5 @@ x-casaos:
     en_US: Craft apps (LinuxServer.io)
   id: by-roket.linuxserver.craft-apps
   port_map: '3000'
-  version: 0.23.1
+  version: 0.24.1
   index: /
