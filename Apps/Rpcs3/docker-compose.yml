@@ -1,7 +1,7 @@
 name: linuxserver-rpcs3
 services:
   rpcs3:
-    image: linuxserver/rpcs3:version-build-67d376314e61f6505b59cbe63734dacbac8528b4
+    image: linuxserver/rpcs3:version-build-ee50b804ac62483b452daa1e6df80ffed1e72c99
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -185,5 +185,5 @@ x-casaos:
   category: Others
   id: by-roket.linuxserver.rpcs3
   port_map: '3000'
-  version: version-build-67d376314e61f6505b59cbe63734dacbac8528b4
+  version: version-build-ee50b804ac62483b452daa1e6df80ffed1e72c99
   index: /

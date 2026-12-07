@@ -1,7 +1,7 @@
 name: linuxserver-steam
 services:
   steam:
-    image: linuxserver/steam:version-c3cad7c0
+    image: linuxserver/steam:version-8a26f5db
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -135,5 +135,5 @@ x-casaos:
   category: Others
   id: by-roket.linuxserver.steam
   port_map: '3000'
-  version: version-c3cad7c0
+  version: version-8a26f5db
   index: /
