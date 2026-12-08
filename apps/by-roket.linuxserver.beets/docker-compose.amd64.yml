@@ -1,7 +1,7 @@
 name: linuxserver-beets
 services:
   beets:
-    image: linuxserver/beets:2.14.1@sha256:f941aa3a4a504b70ef587fd99964bda435b232d39d5c43b3457e0a9c50fc4c61
+    image: linuxserver/beets:2.15.0@sha256:cd5d3933956205d43a565f5751f0484d556311cecf4710b7531deadc070f37c7
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Beets（LinuxServer.io）
   id: by-roket.linuxserver.beets
   port_map: '8337'
-  version: 2.14.1
+  version: 2.15.0
   index: /

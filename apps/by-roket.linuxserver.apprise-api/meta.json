@@ -12,13 +12,13 @@
   "title": "Apprise api (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.apprise-api",
-  "version": "2.2.0",
+  "version": "2.4.0",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 72573446,
-    "arm64": 72959221
+    "amd64": 73428172,
+    "arm64": 73768037
   }
 }

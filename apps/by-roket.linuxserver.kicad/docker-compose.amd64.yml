@@ -1,7 +1,7 @@
 name: linuxserver-kicad
 services:
   kicad:
-    image: linuxserver/kicad:10.0.3@sha256:b2b76efa64b04c6894526c0cd3b7f714e86acab2a9ee9514a743dfaed2e6782d
+    image: linuxserver/kicad:10.0.8@sha256:af6069bc089b133165e3194e870cda6d6435c5edb3e7e4421a69bfaca7569678
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Kicad（LinuxServer.io）
   id: by-roket.linuxserver.kicad
   port_map: '3000'
-  version: 10.0.3
+  version: 10.0.8
   index: /

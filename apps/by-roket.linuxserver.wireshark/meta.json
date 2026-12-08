@@ -12,13 +12,13 @@
   "title": "Wireshark (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.wireshark",
-  "version": "4.6.9",
+  "version": "4.6.10",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 678554067,
-    "arm64": 631663893
+    "amd64": 587787335,
+    "arm64": 550878963
   }
 }

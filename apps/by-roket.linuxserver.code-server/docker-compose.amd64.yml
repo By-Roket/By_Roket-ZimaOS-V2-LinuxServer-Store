@@ -1,7 +1,7 @@
 name: linuxserver-code-server
 services:
   code-server:
-    image: linuxserver/code-server:4.146.0@sha256:49b257f0817c77358ea1779a581a37a0ed3a5af5c01abf6d2b3f47b0cdb8329a
+    image: linuxserver/code-server:4.149.0@sha256:958c145fa74edea416053fecf40c375d82c72addddaf37f7dba9b164005ead1d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,5 +56,5 @@ x-casaos:
     zh_TW: Code server（LinuxServer.io）
   id: by-roket.linuxserver.code-server
   port_map: '8443'
-  version: 4.146.0
+  version: 4.149.0
   index: /

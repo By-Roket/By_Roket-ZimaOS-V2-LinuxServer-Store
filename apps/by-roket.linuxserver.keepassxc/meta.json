@@ -12,13 +12,13 @@
   "title": "Keepassxc (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.keepassxc",
-  "version": "2.7.12",
+  "version": "2.8.0",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 624309099,
-    "arm64": 580440271
+    "amd64": 552198639,
+    "arm64": 516211485
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-limnoria
 services:
   limnoria:
-    image: linuxserver/limnoria:2026.10.4@sha256:7c85c0d2080144ecd67e9938f6ffc7d157fac06089b0a8ed7843e63bef92e0ed
+    image: linuxserver/limnoria:2026.12.4@sha256:895ae2ddcc0ae9f6a7fc8228db1be11de83607e3f7638e495e87b02799724215
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Limnoria（LinuxServer.io）
   id: by-roket.linuxserver.limnoria
   port_map: '8080'
-  version: 2026.10.4
+  version: 2026.12.4
   index: /

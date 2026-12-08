@@ -1,7 +1,7 @@
 name: linuxserver-duckdns
 services:
   duckdns:
-    image: linuxserver/duckdns:version-65408b35
+    image: linuxserver/duckdns:version-947d287b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,5 +56,5 @@ x-casaos:
     zh_TW: Duckdns（LinuxServer.io）
   id: by-roket.linuxserver.duckdns
   port_map: '80'
-  version: version-65408b35
+  version: version-947d287b
   index: /

@@ -12,13 +12,13 @@
   "title": "Altus (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.altus",
-  "version": "5.8.5",
+  "version": "5.9.0",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1011158129,
-    "arm64": 977928698
+    "amd64": 654342448,
+    "arm64": 638854670
   }
 }

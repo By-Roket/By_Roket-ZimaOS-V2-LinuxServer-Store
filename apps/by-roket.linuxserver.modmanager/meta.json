@@ -12,13 +12,13 @@
   "title": "Modmanager (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.modmanager",
-  "version": "version-2b66ac75",
+  "version": "version-0f82c542",
   "categories": [
     "developer"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 23513975,
-    "arm64": 23516772
+    "amd64": 23522427,
+    "arm64": 23521488
   }
 }
