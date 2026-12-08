@@ -1,7 +1,7 @@
 name: linuxserver-lollypop
 services:
   lollypop:
-    image: linuxserver/lollypop:1.4.45
+    image: linuxserver/lollypop:1.4.49
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -170,5 +170,5 @@ x-casaos:
   category: Media
   id: by-roket.linuxserver.lollypop
   port_map: '3000'
-  version: 1.4.45
+  version: 1.4.49
   index: /

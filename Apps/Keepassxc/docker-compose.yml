@@ -1,7 +1,7 @@
 name: linuxserver-keepassxc
 services:
   keepassxc:
-    image: linuxserver/keepassxc:2.7.12
+    image: linuxserver/keepassxc:2.8.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -196,5 +196,5 @@ x-casaos:
   category: Others
   id: by-roket.linuxserver.keepassxc
   port_map: '3000'
-  version: 2.7.12
+  version: 2.8.0
   index: /
