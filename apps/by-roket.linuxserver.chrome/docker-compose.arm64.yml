@@ -1,7 +1,7 @@
 name: linuxserver-chrome
 services:
   chrome:
-    image: linuxserver/chrome:158.0.8127@sha256:032cfb213ecd87cbe8527ef89fb5b90a4d558be63e32b9e524f71ff8893c5bb5
+    image: linuxserver/chrome:159.0.8154@sha256:ad38dc4a55e6b99ffdadd16ac7902c96150c9026e5b8b3c9e6cbf200304fde40
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Chrome（LinuxServer.io）
   id: by-roket.linuxserver.chrome
   port_map: '3000'
-  version: 158.0.8127
+  version: 159.0.8154
   index: /

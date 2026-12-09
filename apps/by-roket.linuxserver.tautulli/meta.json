@@ -12,13 +12,13 @@
   "title": "Tautulli (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.tautulli",
-  "version": "2.19.1",
+  "version": "2.19.2",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 58992456,
-    "arm64": 59868061
+    "amd64": 63048767,
+    "arm64": 63883789
   }
 }

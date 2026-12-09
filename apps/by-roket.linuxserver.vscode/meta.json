@@ -12,13 +12,13 @@
   "title": "Vscode (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.vscode",
-  "version": "1.149.0",
+  "version": "1.149.1",
   "categories": [
     "developer"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1163331315,
-    "arm64": 1121282670
+    "amd64": 1164479816,
+    "arm64": 1120992344
   }
 }

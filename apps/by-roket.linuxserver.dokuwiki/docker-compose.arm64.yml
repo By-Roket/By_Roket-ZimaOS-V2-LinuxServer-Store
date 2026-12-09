@@ -1,7 +1,7 @@
 name: linuxserver-dokuwiki
 services:
   dokuwiki:
-    image: linuxserver/dokuwiki:version-2026-07-14c@sha256:65f3c06441e4231e8d1da558a6be9e0f06e6926c9e4eb15ad06019d70ad5c2ba
+    image: linuxserver/dokuwiki:version-2026-07-14d@sha256:ae62f9c704ffe0b4d95aa4d9f92e8d17a714c3f1745df9cd21a7b97e29aed127
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Dokuwiki（LinuxServer.io）
   id: by-roket.linuxserver.dokuwiki
   port_map: '80'
-  version: version-2026-07-14c
+  version: version-2026-07-14d
   index: /

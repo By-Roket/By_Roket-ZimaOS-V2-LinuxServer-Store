@@ -1,7 +1,7 @@
 name: linuxserver-swag
 services:
   swag:
-    image: linuxserver/swag:5.10.0@sha256:beef51210fa1748bcf63d6daa4c19b855fb2682e8e2f821a95cb97e227f6a88d
+    image: linuxserver/swag:5.11.0@sha256:375f52d3f2122240a34f3c3206133b32fd174d5b72ec385ca415a62346fb25aa
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -69,5 +69,5 @@ x-casaos:
     zh_TW: Swag（LinuxServer.io）
   id: by-roket.linuxserver.swag
   port_map: '80'
-  version: 5.10.0
+  version: 5.11.0
   index: /

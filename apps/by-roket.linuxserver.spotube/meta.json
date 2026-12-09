@@ -12,13 +12,13 @@
   "title": "Spotube (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.spotube",
-  "version": "6.1.0",
+  "version": "6.2.0",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1080531104,
-    "arm64": 1036028838
+    "amd64": 722765330,
+    "arm64": 699461194
   }
 }

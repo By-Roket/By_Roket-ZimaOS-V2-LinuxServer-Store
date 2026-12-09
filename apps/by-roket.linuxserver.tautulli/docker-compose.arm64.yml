@@ -1,7 +1,7 @@
 name: linuxserver-tautulli
 services:
   tautulli:
-    image: linuxserver/tautulli:2.19.1@sha256:7f2fd7998fafda346964a5e76c69a6672394fe84c06c285bfca3e8301712d223
+    image: linuxserver/tautulli:2.19.2@sha256:509d1fa370ef76e738ce862bca51cfd14244c8d38eb507aecd118a828ec3a806
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Tautulli（LinuxServer.io）
   id: by-roket.linuxserver.tautulli
   port_map: '8181'
-  version: 2.19.1
+  version: 2.19.2
   index: /

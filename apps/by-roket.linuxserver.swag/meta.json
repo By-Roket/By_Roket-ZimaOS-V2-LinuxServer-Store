@@ -12,13 +12,13 @@
   "title": "Swag (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.swag",
-  "version": "5.10.0",
+  "version": "5.11.0",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 161995828,
-    "arm64": 162070115
+    "amd64": 164368684,
+    "arm64": 164400344
   }
 }

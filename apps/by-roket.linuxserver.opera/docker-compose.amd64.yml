@@ -1,7 +1,7 @@
 name: linuxserver-opera
 services:
   opera:
-    image: linuxserver/opera:141.0.6089@sha256:d72eb7e94918c670600c1b876d68ee3b5dbe8c378121ed8a841aefc22c66f7fd
+    image: linuxserver/opera:142.0.6098@sha256:d5df8b8e3ad50e0a8c3f80ea4be02aaa68f6e44cbd4a851773299cfc7155cc65
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Opera（LinuxServer.io）
   id: by-roket.linuxserver.opera
   port_map: '3000'
-  version: 141.0.6089
+  version: 142.0.6098
   index: /

@@ -12,13 +12,13 @@
   "title": "Rustdesk (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.rustdesk",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 583681533,
-    "arm64": 559009845
+    "amd64": 583702291,
+    "arm64": 559022687
   }
 }

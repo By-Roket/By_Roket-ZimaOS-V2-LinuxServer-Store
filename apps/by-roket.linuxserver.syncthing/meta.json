@@ -12,13 +12,13 @@
   "title": "Syncthing (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.syncthing",
-  "version": "2.1.7",
+  "version": "2.2.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 28117924,
-    "arm64": 28062365
+    "amd64": 28426940,
+    "arm64": 28258835
   }
 }

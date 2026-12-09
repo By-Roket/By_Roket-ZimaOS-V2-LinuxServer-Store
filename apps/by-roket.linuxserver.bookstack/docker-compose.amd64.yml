@@ -1,7 +1,7 @@
 name: linuxserver-bookstack
 services:
   bookstack:
-    image: linuxserver/bookstack:26.09.3@sha256:48da92b594d1246eedbb822d7b7ab667c845eeaf17c4947699c7042ce86f127c
+    image: linuxserver/bookstack:26.12.20261208@sha256:14c983f4406c88bded455cb99551c9228de6f181f937448ca202f0890ae27312
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -57,5 +57,5 @@ x-casaos:
     zh_TW: Bookstack（LinuxServer.io）
   id: by-roket.linuxserver.bookstack
   port_map: '80'
-  version: 26.09.3
+  version: 26.12.20261208
   index: /

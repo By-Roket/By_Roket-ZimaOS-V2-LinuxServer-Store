@@ -1,7 +1,7 @@
 name: linuxserver-syncthing
 services:
   syncthing:
-    image: linuxserver/syncthing:2.1.7@sha256:fbb8e6850c9ddbebe5b1fba76e853f5380be3d61416a5b6a6fed63256c180931
+    image: linuxserver/syncthing:2.2.0@sha256:581c32f060520755d0effd8c3088fefb3f5a9f9b0271b4b3ad517b874a2edecd
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -63,6 +63,6 @@ x-casaos:
     zh_CN: Syncthing（LinuxServer.io）
     zh_TW: Syncthing（LinuxServer.io）
   id: by-roket.linuxserver.syncthing
-  version: 2.1.7
+  version: 2.2.0
   index: /
   port_map: '8384'

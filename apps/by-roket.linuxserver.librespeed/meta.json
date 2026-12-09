@@ -12,13 +12,13 @@
   "title": "Librespeed (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.librespeed",
-  "version": "6.3.1",
+  "version": "6.3.2",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 64435310,
-    "arm64": 64974619
+    "amd64": 64446828,
+    "arm64": 64975379
   }
 }
