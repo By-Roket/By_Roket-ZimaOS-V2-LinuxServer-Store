@@ -1,7 +1,7 @@
 name: linuxserver-brave
 services:
   brave:
-    image: linuxserver/brave:1.100.62@sha256:722acbadfb6520509f9414c7b887bffbe0bcf56dbd8e6ee78288b001c76c1f9f
+    image: linuxserver/brave:1.101.63@sha256:a0192add05f6eeabfd3bb02fe5bcbce8fa2868e04098c7e7eb2347c0da43e1d1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Brave（LinuxServer.io）
   id: by-roket.linuxserver.brave
   port_map: '3000'
-  version: 1.100.62
+  version: 1.101.63
   index: /

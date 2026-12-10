@@ -1,7 +1,7 @@
 name: linuxserver-intellij-idea
 services:
   intellij-idea:
-    image: linuxserver/intellij-idea:2026.3.0@sha256:3962736bcf42298bedf03f0253ced1bfe42f75bed8281922a297f6d41fabde4c
+    image: linuxserver/intellij-idea:2026.3.1@sha256:3da454ae19dedcc379a9e0efa4102d27dffd85e88c9c88bb2c68a0c72f8a6fd1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Intellij idea（LinuxServer.io）
   id: by-roket.linuxserver.intellij-idea
   port_map: '3000'
-  version: 2026.3.0
+  version: 2026.3.1
   index: /

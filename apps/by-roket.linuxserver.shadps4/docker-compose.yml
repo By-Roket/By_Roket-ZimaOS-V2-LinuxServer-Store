@@ -1,7 +1,7 @@
 name: linuxserver-shadps4
 services:
   shadps4:
-    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4
+    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-09-26c7ee623dabb8f2999d5f90ebabc69932239126
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Shadps4（LinuxServer.io）
   id: by-roket.linuxserver.shadps4
   port_map: '3000'
-  version: version-shadPS4QtLauncher-2026-12-07-cd9bd5141fc06911617f4a4dfb9dd641f06875b4
+  version: version-shadPS4QtLauncher-2026-12-09-26c7ee623dabb8f2999d5f90ebabc69932239126
   index: /
