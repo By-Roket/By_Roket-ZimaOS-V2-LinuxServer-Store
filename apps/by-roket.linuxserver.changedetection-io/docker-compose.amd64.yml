@@ -1,7 +1,7 @@
 name: linuxserver-changedetection-io
 services:
   changedetection-io:
-    image: linuxserver/changedetection.io:0.71.1@sha256:1b69a220e47af00eb86d4513802f4a820bf68e3b3d56f3efcbc3b81e153bcc14
+    image: linuxserver/changedetection.io:0.71.2@sha256:8e6321f576d3bfabae52a1c9312a893719e3092935701a3e83ef89c36a9ac0b8
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -51,5 +51,5 @@ x-casaos:
     zh_TW: Changedetection. Io（LinuxServer.io）
   id: by-roket.linuxserver.changedetection-io
   port_map: '5000'
-  version: 0.71.1
+  version: 0.71.2
   index: /

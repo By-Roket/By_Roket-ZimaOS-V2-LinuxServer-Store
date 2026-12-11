@@ -1,7 +1,7 @@
 name: linuxserver-nginx
 services:
   nginx:
-    image: linuxserver/nginx:1.30.8@sha256:c899609ac92bf2fb8c560ccc43a52d8892044347615321ac64e80a460e2300f0
+    image: linuxserver/nginx:1.30.9@sha256:11c7b40b91c3749418a0cd4735389967206d47ced169d0e20fab8e02c3b10688
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -54,5 +54,5 @@ x-casaos:
     zh_TW: Nginx（LinuxServer.io）
   id: by-roket.linuxserver.nginx
   port_map: '80'
-  version: 1.30.8
+  version: 1.30.9
   index: /

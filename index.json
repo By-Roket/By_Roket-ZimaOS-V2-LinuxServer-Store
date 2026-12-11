@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T18:32:10Z",
+  "updated_at": "2026-12-11T19:50:15Z",
   "app_count": 249,
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "apps": [
@@ -22,7 +22,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.adguardhome-sync/assets/adguardhomesync-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.adguardhome-sync/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.adguardhome-sync/meta.json",
-      "content_hash": "6e0cfeca",
+      "content_hash": "ce0eae3a",
       "version": "0.10.2"
     },
     {
@@ -43,7 +43,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.airsonic-advanced/assets/airsonic-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.airsonic-advanced/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.airsonic-advanced/meta.json",
-      "content_hash": "2b2afe80",
+      "content_hash": "f703bf8f",
       "version": "11.1.4"
     },
     {
@@ -64,8 +64,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.altus/assets/altus-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.altus/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.altus/meta.json",
-      "content_hash": "559835da",
-      "version": "5.9.0"
+      "content_hash": "db89a842",
+      "version": "5.10.0"
     },
     {
       "id": "by-roket.linuxserver.apprise-api",
@@ -85,7 +85,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.apprise-api/assets/logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.apprise-api/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.apprise-api/meta.json",
-      "content_hash": "e7815b7d",
+      "content_hash": "4c497214",
       "version": "2.4.0"
     },
     {
@@ -106,7 +106,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ardour/assets/ardour-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ardour/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ardour/meta.json",
-      "content_hash": "ebed3827"
+      "content_hash": "9ece4c0a"
     },
     {
       "id": "by-roket.linuxserver.audacity",
@@ -125,7 +125,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.audacity/assets/audacity-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.audacity/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.audacity/meta.json",
-      "content_hash": "7efa9a69",
+      "content_hash": "b0504f79",
       "version": "4.0.2"
     },
     {
@@ -166,7 +166,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.azahar/assets/azahar-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.azahar/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.azahar/meta.json",
-      "content_hash": "32f6b641",
+      "content_hash": "6d5fb40e",
       "version": "2127.1.20261204"
     },
     {
@@ -187,7 +187,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.babybuddy/assets/babybuddy-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.babybuddy/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.babybuddy/meta.json",
-      "content_hash": "aad06964",
+      "content_hash": "67c11546",
       "version": "2.11.0"
     },
     {
@@ -207,7 +207,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.bambustudio/assets/bambustudio-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.bambustudio/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.bambustudio/meta.json",
-      "content_hash": "bd5b6e1e"
+      "content_hash": "26a4c683"
     },
     {
       "id": "by-roket.linuxserver.bazarr",
@@ -227,7 +227,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.bazarr/assets/bazarr.webp",
       "compose_url": "/apps/by-roket.linuxserver.bazarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.bazarr/meta.json",
-      "content_hash": "6a8ec54d",
+      "content_hash": "48e49304",
       "version": "1.6.2"
     },
     {
@@ -248,7 +248,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.beets/assets/beets-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.beets/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.beets/meta.json",
-      "content_hash": "5ed9bc9c",
+      "content_hash": "842bf94e",
       "version": "2.15.0"
     },
     {
@@ -269,7 +269,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.bitcoin-knots/assets/bitcoin-knots-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.bitcoin-knots/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.bitcoin-knots/meta.json",
-      "content_hash": "fee1e716",
+      "content_hash": "460eda2e",
       "version": "29.5.1"
     },
     {
@@ -289,8 +289,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.blade-of-agony/assets/boa-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.blade-of-agony/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.blade-of-agony/meta.json",
-      "content_hash": "323593d7",
-      "version": "3.1.20261204"
+      "content_hash": "77d0283b",
+      "version": "3.1.20261211"
     },
     {
       "id": "by-roket.linuxserver.blender",
@@ -310,7 +310,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.blender/assets/blender-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.blender/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.blender/meta.json",
-      "content_hash": "b59756fc",
+      "content_hash": "f48b98e0",
       "version": "5.3.1"
     },
     {
@@ -331,7 +331,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.boinc/assets/boinc_logo_black.webp",
       "compose_url": "/apps/by-roket.linuxserver.boinc/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.boinc/meta.json",
-      "content_hash": "b17ad0e9",
+      "content_hash": "7bf8a1c8",
       "version": "8.2.8"
     },
     {
@@ -352,7 +352,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.booksonic-air/assets/booksonic-air.webp",
       "compose_url": "/apps/by-roket.linuxserver.booksonic-air/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.booksonic-air/meta.json",
-      "content_hash": "325f6a5e",
+      "content_hash": "98a99626",
       "version": "2201.1.0"
     },
     {
@@ -373,7 +373,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.bookstack/assets/bookstack-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.bookstack/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.bookstack/meta.json",
-      "content_hash": "9a3a0468",
+      "content_hash": "b1d29158",
       "version": "26.12.20261208"
     },
     {
@@ -394,7 +394,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.brave/assets/brave-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.brave/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.brave/meta.json",
-      "content_hash": "c3d6ad22",
+      "content_hash": "2ac31750",
       "version": "1.101.63"
     },
     {
@@ -415,7 +415,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.budge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.budge/meta.json",
-      "content_hash": "f07a11d0",
+      "content_hash": "b20f3fd0",
       "version": "0.0.9"
     },
     {
@@ -436,7 +436,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.build-agent/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.build-agent/meta.json",
-      "content_hash": "fd3d51c0"
+      "content_hash": "f8d24aa2"
     },
     {
       "id": "by-roket.linuxserver.calibre",
@@ -456,7 +456,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.calibre/assets/calibre-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.calibre/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.calibre/meta.json",
-      "content_hash": "7a705fb8",
+      "content_hash": "471e0434",
       "version": "9.20.0"
     },
     {
@@ -477,7 +477,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.calibre-web/assets/calibre-web-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.calibre-web/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.calibre-web/meta.json",
-      "content_hash": "ed3b975a",
+      "content_hash": "26fa8a8f",
       "version": "0.6.27"
     },
     {
@@ -498,7 +498,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.calligra/assets/calligra-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.calligra/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.calligra/meta.json",
-      "content_hash": "bfe8f7bd",
+      "content_hash": "5c51dae5",
       "version": "3.2.1"
     },
     {
@@ -519,8 +519,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.changedetection-io/assets/changedetection-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.changedetection-io/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.changedetection-io/meta.json",
-      "content_hash": "ab8c48f6",
-      "version": "0.71.1"
+      "content_hash": "026503e5",
+      "version": "0.71.2"
     },
     {
       "id": "by-roket.linuxserver.chrome",
@@ -540,7 +540,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.chrome/assets/chrome-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.chrome/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.chrome/meta.json",
-      "content_hash": "7ca32462",
+      "content_hash": "13dcb559",
       "version": "159.0.8154"
     },
     {
@@ -561,7 +561,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.chromium/assets/chromium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.chromium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.chromium/meta.json",
-      "content_hash": "07d0808d"
+      "content_hash": "dc0c295a"
     },
     {
       "id": "by-roket.linuxserver.ci",
@@ -580,7 +580,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.ci/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ci/meta.json",
-      "content_hash": "b10d191b"
+      "content_hash": "87a24206"
     },
     {
       "id": "by-roket.linuxserver.ci-debug",
@@ -599,7 +599,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.ci-debug/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ci-debug/meta.json",
-      "content_hash": "4d8aaa31"
+      "content_hash": "2670946b"
     },
     {
       "id": "by-roket.linuxserver.citron",
@@ -618,7 +618,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.citron/assets/citron-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.citron/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.citron/meta.json",
-      "content_hash": "c4c67f6a"
+      "content_hash": "a4010166"
     },
     {
       "id": "by-roket.linuxserver.code-server",
@@ -638,7 +638,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.code-server/assets/code-server-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.code-server/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.code-server/meta.json",
-      "content_hash": "460d9b37",
+      "content_hash": "0f47087c",
       "version": "4.150.0"
     },
     {
@@ -659,7 +659,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.cops/assets/cops-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.cops/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.cops/meta.json",
-      "content_hash": "873486e8",
+      "content_hash": "552acdd3",
       "version": "4.6.1"
     },
     {
@@ -680,8 +680,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.craft-apps/assets/artcraft-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.craft-apps/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.craft-apps/meta.json",
-      "content_hash": "5965e080",
-      "version": "0.24.4"
+      "content_hash": "56b8385d",
+      "version": "0.24.6"
     },
     {
       "id": "by-roket.linuxserver.cura",
@@ -700,7 +700,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.cura/assets/cura-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.cura/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.cura/meta.json",
-      "content_hash": "29e9b0c4",
+      "content_hash": "31c24ac9",
       "version": "5.14.1"
     },
     {
@@ -721,7 +721,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.d2-builder/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.d2-builder/meta.json",
-      "content_hash": "10965611",
+      "content_hash": "191df89b",
       "version": "0.6.8"
     },
     {
@@ -742,7 +742,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.daapd/assets/daapd-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.daapd/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.daapd/meta.json",
-      "content_hash": "cc25dcc4",
+      "content_hash": "11b98137",
       "version": "28.10.20250108"
     },
     {
@@ -763,7 +763,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.darktable/assets/darktable-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.darktable/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.darktable/meta.json",
-      "content_hash": "6247b049",
+      "content_hash": "1c5060b7",
       "version": "25.6.2"
     },
     {
@@ -784,7 +784,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.davos/assets/list.webp",
       "compose_url": "/apps/by-roket.linuxserver.davos/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.davos/meta.json",
-      "content_hash": "1920bcf0",
+      "content_hash": "cffaebb5",
       "version": "2.2.2"
     },
     {
@@ -805,7 +805,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ddclient/assets/ddclient-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ddclient/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ddclient/meta.json",
-      "content_hash": "e6c34e0a",
+      "content_hash": "0e1efa61",
       "version": "4.0.0"
     },
     {
@@ -826,7 +826,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.deluge/assets/deluge-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.deluge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.deluge/meta.json",
-      "content_hash": "f3e6ed87",
+      "content_hash": "1e6f18b8",
       "version": "2.2.0"
     },
     {
@@ -846,7 +846,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.digikam/assets/digikam.webp",
       "compose_url": "/apps/by-roket.linuxserver.digikam/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.digikam/meta.json",
-      "content_hash": "d9aa1cae",
+      "content_hash": "daf57aa1",
       "version": "9.2.0"
     },
     {
@@ -867,7 +867,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dillinger/assets/dillinger.webp",
       "compose_url": "/apps/by-roket.linuxserver.dillinger/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dillinger/meta.json",
-      "content_hash": "f25c5de8",
+      "content_hash": "bc26d606",
       "version": "3.39.1"
     },
     {
@@ -888,7 +888,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.diskover/assets/diskover.webp",
       "compose_url": "/apps/by-roket.linuxserver.diskover/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.diskover/meta.json",
-      "content_hash": "abdb7f94",
+      "content_hash": "cea88f63",
       "version": "2.3.5"
     },
     {
@@ -908,7 +908,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dogwalk/assets/dogwalk-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.dogwalk/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dogwalk/meta.json",
-      "content_hash": "03d0b1ae"
+      "content_hash": "7fd445f9"
     },
     {
       "id": "by-roket.linuxserver.dokuwiki",
@@ -928,7 +928,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dokuwiki/assets/dokuwiki-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.dokuwiki/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dokuwiki/meta.json",
-      "content_hash": "9157a6ad"
+      "content_hash": "2cf1a7f2"
     },
     {
       "id": "by-roket.linuxserver.dolphin",
@@ -947,7 +947,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dolphin/assets/dolphin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.dolphin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dolphin/meta.json",
-      "content_hash": "de0bdfe7"
+      "content_hash": "046d6c2b"
     },
     {
       "id": "by-roket.linuxserver.domoticz",
@@ -967,7 +967,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.domoticz/assets/logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.domoticz/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.domoticz/meta.json",
-      "content_hash": "39f6325d",
+      "content_hash": "5a435346",
       "version": "2023.2.20231129"
     },
     {
@@ -988,7 +988,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.doplarr/assets/doplarr-logo_title.webp",
       "compose_url": "/apps/by-roket.linuxserver.doplarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.doplarr/meta.json",
-      "content_hash": "fbe2c702",
+      "content_hash": "5528a303",
       "version": "3.8.0"
     },
     {
@@ -1009,7 +1009,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.doplarr_rs/assets/doplarr_rs-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.doplarr_rs/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.doplarr_rs/meta.json",
-      "content_hash": "7ba917fc",
+      "content_hash": "47c4e4a3",
       "version": "4.7.0"
     },
     {
@@ -1029,7 +1029,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dosbox-staging/assets/dosbox-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.dosbox-staging/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dosbox-staging/meta.json",
-      "content_hash": "30259c01",
+      "content_hash": "2b23867f",
       "version": "0.83.1"
     },
     {
@@ -1050,7 +1050,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.doublecommander/assets/doublecommander-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.doublecommander/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.doublecommander/meta.json",
-      "content_hash": "f3822c42"
+      "content_hash": "074d7310"
     },
     {
       "id": "by-roket.linuxserver.duckdns",
@@ -1070,7 +1070,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.duckdns/assets/duckdns.webp",
       "compose_url": "/apps/by-roket.linuxserver.duckdns/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.duckdns/meta.json",
-      "content_hash": "1a65d8ae"
+      "content_hash": "a3ce09d0"
     },
     {
       "id": "by-roket.linuxserver.duckstation",
@@ -1090,7 +1090,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.duckstation/assets/duckstation-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.duckstation/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.duckstation/meta.json",
-      "content_hash": "0e2f3fb0"
+      "content_hash": "d6a67918"
     },
     {
       "id": "by-roket.linuxserver.duplicati",
@@ -1110,7 +1110,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.duplicati/assets/duplicati-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.duplicati/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.duplicati/meta.json",
-      "content_hash": "8937cb09",
+      "content_hash": "5dbaaf33",
       "version": "2.4.1"
     },
     {
@@ -1130,7 +1130,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.eden/assets/eden-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.eden/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.eden/meta.json",
-      "content_hash": "f510163f",
+      "content_hash": "d2d1b2ba",
       "version": "0.2.1"
     },
     {
@@ -1151,7 +1151,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.emby/assets/emby-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.emby/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.emby/meta.json",
-      "content_hash": "303bd08a",
+      "content_hash": "45b3993a",
       "version": "4.10.3"
     },
     {
@@ -1172,7 +1172,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.embystat/assets/embystat-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.embystat/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.embystat/meta.json",
-      "content_hash": "e761654f",
+      "content_hash": "5e39478f",
       "version": "0.2.0"
     },
     {
@@ -1193,7 +1193,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.emulatorjs/assets/emulatorjs-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.emulatorjs/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.emulatorjs/meta.json",
-      "content_hash": "010b1010",
+      "content_hash": "3bc44400",
       "version": "1.9.2"
     },
     {
@@ -1214,7 +1214,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.endlessh/assets/openssh-server-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.endlessh/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.endlessh/meta.json",
-      "content_hash": "bf9a690e"
+      "content_hash": "cb04b2dd"
     },
     {
       "id": "by-roket.linuxserver.fail2ban",
@@ -1234,7 +1234,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.fail2ban/assets/fail2ban-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.fail2ban/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.fail2ban/meta.json",
-      "content_hash": "32378f44",
+      "content_hash": "b39087e7",
       "version": "1.1.0"
     },
     {
@@ -1255,7 +1255,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.faster-whisper/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.faster-whisper/meta.json",
-      "content_hash": "6e8f8e15",
+      "content_hash": "397ebeda",
       "version": "3.12.0"
     },
     {
@@ -1276,7 +1276,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.feed2toot/assets/linuxserver-ls-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.feed2toot/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.feed2toot/meta.json",
-      "content_hash": "e08719ee",
+      "content_hash": "daec6aee",
       "version": "0.17.20250110"
     },
     {
@@ -1297,7 +1297,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ferdium/assets/ferdium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ferdium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ferdium/meta.json",
-      "content_hash": "dd830296",
+      "content_hash": "36c31efc",
       "version": "7.2.3"
     },
     {
@@ -1318,7 +1318,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ffmpeg/assets/ffmpeg.webp",
       "compose_url": "/apps/by-roket.linuxserver.ffmpeg/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ffmpeg/meta.json",
-      "content_hash": "3c32a4bd",
+      "content_hash": "261a2ea7",
       "version": "9.0.2"
     },
     {
@@ -1339,7 +1339,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.filezilla/assets/filezilla-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.filezilla/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.filezilla/meta.json",
-      "content_hash": "258b46c7",
+      "content_hash": "733aa6bd",
       "version": "3.69.6"
     },
     {
@@ -1360,7 +1360,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.firefox/assets/firefox-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.firefox/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.firefox/meta.json",
-      "content_hash": "c4c71fa1",
+      "content_hash": "84b7a512",
       "version": "1.2404.1"
     },
     {
@@ -1381,7 +1381,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.fleet/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.fleet/meta.json",
-      "content_hash": "4f4d2285",
+      "content_hash": "120e7942",
       "version": "2.3.3"
     },
     {
@@ -1402,8 +1402,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.flexget/assets/flexget-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.flexget/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.flexget/meta.json",
-      "content_hash": "3bb6b7ec",
-      "version": "3.22.19"
+      "content_hash": "4c61c5de",
+      "version": "3.22.20"
     },
     {
       "id": "by-roket.linuxserver.flycast",
@@ -1422,7 +1422,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.flycast/assets/flycast-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.flycast/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.flycast/meta.json",
-      "content_hash": "4843da60",
+      "content_hash": "4a636e8e",
       "version": "2.7.20261206"
     },
     {
@@ -1443,7 +1443,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.foldingathome/assets/foldingathome-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.foldingathome/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.foldingathome/meta.json",
-      "content_hash": "de9920c9",
+      "content_hash": "572dc6cc",
       "version": "8.5.6"
     },
     {
@@ -1464,7 +1464,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.freecad/assets/freecad-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.freecad/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.freecad/meta.json",
-      "content_hash": "f3e6a2ed",
+      "content_hash": "35c9defe",
       "version": "26.3.20261204"
     },
     {
@@ -1485,7 +1485,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.freetube/assets/freetube-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.freetube/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.freetube/meta.json",
-      "content_hash": "254335f7"
+      "content_hash": "32c21c70"
     },
     {
       "id": "by-roket.linuxserver.freshrss",
@@ -1505,7 +1505,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.freshrss/assets/freshrss-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.freshrss/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.freshrss/meta.json",
-      "content_hash": "558e0980",
+      "content_hash": "5e0716f0",
       "version": "1.31.0"
     },
     {
@@ -1526,7 +1526,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.gimp/assets/gimp-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.gimp/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.gimp/meta.json",
-      "content_hash": "ce8f6ee3"
+      "content_hash": "35c7b2a1"
     },
     {
       "id": "by-roket.linuxserver.github-desktop",
@@ -1546,7 +1546,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.github-desktop/assets/github-desktop-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.github-desktop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.github-desktop/meta.json",
-      "content_hash": "4986695c",
+      "content_hash": "3a54a03a",
       "version": "3.4.13"
     },
     {
@@ -1567,7 +1567,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.gitqlient/assets/gitqlient-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.gitqlient/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.gitqlient/meta.json",
-      "content_hash": "5312ec4a",
+      "content_hash": "b8e8aee5",
       "version": "1.6.3"
     },
     {
@@ -1588,8 +1588,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.grav/assets/grav-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.grav/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.grav/meta.json",
-      "content_hash": "4b5fc9b9",
-      "version": "2.2.42"
+      "content_hash": "7652c191",
+      "version": "2.2.43"
     },
     {
       "id": "by-roket.linuxserver.grocy",
@@ -1609,7 +1609,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.grocy/assets/grocy-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.grocy/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.grocy/meta.json",
-      "content_hash": "8228b98b",
+      "content_hash": "a3b13a33",
       "version": "4.7.1"
     },
     {
@@ -1630,7 +1630,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.gzdoom/assets/gzdoom-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.gzdoom/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.gzdoom/meta.json",
-      "content_hash": "f3c7e092",
+      "content_hash": "4950c1d4",
       "version": "4.14.2"
     },
     {
@@ -1651,7 +1651,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.habridge/assets/habridge-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.habridge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.habridge/meta.json",
-      "content_hash": "c6907391",
+      "content_hash": "3642a56d",
       "version": "5.4.1"
     },
     {
@@ -1671,7 +1671,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.handbrake/assets/handbrake-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.handbrake/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.handbrake/meta.json",
-      "content_hash": "a20b636c",
+      "content_hash": "eff9112a",
       "version": "1.11.2"
     },
     {
@@ -1692,7 +1692,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.headphones/assets/headphones-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.headphones/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.headphones/meta.json",
-      "content_hash": "3ee1ccb3"
+      "content_hash": "cf12a6c9"
     },
     {
       "id": "by-roket.linuxserver.healthchecks",
@@ -1712,7 +1712,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.healthchecks/assets/healthchecks-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.healthchecks/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.healthchecks/meta.json",
-      "content_hash": "7bc3897a",
+      "content_hash": "01217df2",
       "version": "5.0.3"
     },
     {
@@ -1733,7 +1733,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.hedgedoc/assets/hedgedoc-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.hedgedoc/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.hedgedoc/meta.json",
-      "content_hash": "83494923",
+      "content_hash": "664fba85",
       "version": "1.12.3"
     },
     {
@@ -1754,7 +1754,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.heimdall/assets/heimdall-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.heimdall/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.heimdall/meta.json",
-      "content_hash": "2c8c3d37",
+      "content_hash": "bb30010b",
       "version": "2.8.5"
     },
     {
@@ -1775,8 +1775,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.helium/assets/helium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.helium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.helium/meta.json",
-      "content_hash": "60d680e4",
-      "version": "0.22.7"
+      "content_hash": "bd728468",
+      "version": "0.23.1"
     },
     {
       "id": "by-roket.linuxserver.hishtory-server",
@@ -1796,7 +1796,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.hishtory-server/assets/hishtory-server-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.hishtory-server/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.hishtory-server/meta.json",
-      "content_hash": "4473f25a",
+      "content_hash": "3eab3737",
       "version": "0.335.20261204"
     },
     {
@@ -1817,8 +1817,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.homeassistant/assets/favicon-192x192-full.webp",
       "compose_url": "/apps/by-roket.linuxserver.homeassistant/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.homeassistant/meta.json",
-      "content_hash": "720460fa",
-      "version": "2026.12.1"
+      "content_hash": "bb76c504",
+      "version": "2026.12.2"
     },
     {
       "id": "by-roket.linuxserver.htpcmanager",
@@ -1838,7 +1838,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.htpcmanager/assets/htpcmanager-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.htpcmanager/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.htpcmanager/meta.json",
-      "content_hash": "ed0a6269"
+      "content_hash": "5d5ca11d"
     },
     {
       "id": "by-roket.linuxserver.inkscape",
@@ -1858,7 +1858,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.inkscape/assets/inkscape-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.inkscape/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.inkscape/meta.json",
-      "content_hash": "ec8f5bed",
+      "content_hash": "384399aa",
       "version": "1.4.2"
     },
     {
@@ -1878,7 +1878,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.intellij-idea/assets/intellij-idea-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.intellij-idea/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.intellij-idea/meta.json",
-      "content_hash": "ff13ff17",
+      "content_hash": "c3890fec",
       "version": "2026.3.1"
     },
     {
@@ -1899,7 +1899,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.jackett/assets/jackett-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.jackett/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.jackett/meta.json",
-      "content_hash": "cacebb27",
+      "content_hash": "7149342f",
       "version": "0.25.126"
     },
     {
@@ -1920,7 +1920,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.jellyfin/assets/jellyfin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.jellyfin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.jellyfin/meta.json",
-      "content_hash": "535e5f63"
+      "content_hash": "c46875d1"
     },
     {
       "id": "by-roket.linuxserver.jenkins-builder",
@@ -1940,7 +1940,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.jenkins-builder/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.jenkins-builder/meta.json",
-      "content_hash": "8e289355"
+      "content_hash": "ecdd42fe"
     },
     {
       "id": "by-roket.linuxserver.joplin",
@@ -1959,7 +1959,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.joplin/assets/joplin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.joplin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.joplin/meta.json",
-      "content_hash": "4544bfa4",
+      "content_hash": "0806eb27",
       "version": "3.7.24"
     },
     {
@@ -1980,7 +1980,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kali-linux/assets/kali-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.kali-linux/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kali-linux/meta.json",
-      "content_hash": "604e2eac"
+      "content_hash": "7425e92d"
     },
     {
       "id": "by-roket.linuxserver.kasm",
@@ -2000,7 +2000,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kasm/assets/kasm_wide.webp",
       "compose_url": "/apps/by-roket.linuxserver.kasm/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kasm/meta.json",
-      "content_hash": "62b20e2b",
+      "content_hash": "155add7c",
       "version": "1.19.0"
     },
     {
@@ -2021,7 +2021,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kavita/assets/kavita-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.kavita/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kavita/meta.json",
-      "content_hash": "3d41d48a",
+      "content_hash": "c1b1ec29",
       "version": "0.9.1"
     },
     {
@@ -2042,7 +2042,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kdenlive/assets/kdenlive-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.kdenlive/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kdenlive/meta.json",
-      "content_hash": "1f277d45"
+      "content_hash": "8f9a406f"
     },
     {
       "id": "by-roket.linuxserver.keepassxc",
@@ -2062,7 +2062,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.keepassxc/assets/keepassxc-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.keepassxc/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.keepassxc/meta.json",
-      "content_hash": "822bd753",
+      "content_hash": "775b52eb",
       "version": "2.8.0"
     },
     {
@@ -2083,7 +2083,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kicad/assets/kicad-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.kicad/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kicad/meta.json",
-      "content_hash": "a0a37fe9",
+      "content_hash": "35ebc785",
       "version": "10.0.8"
     },
     {
@@ -2104,7 +2104,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kimai/assets/kimai-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.kimai/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kimai/meta.json",
-      "content_hash": "eecc8485",
+      "content_hash": "74846f8c",
       "version": "2.74.0"
     },
     {
@@ -2125,7 +2125,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.kometa/assets/kometa-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.kometa/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.kometa/meta.json",
-      "content_hash": "bdb90018",
+      "content_hash": "f600ee44",
       "version": "2.5.5"
     },
     {
@@ -2145,7 +2145,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.krita/assets/krita-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.krita/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.krita/meta.json",
-      "content_hash": "33106c9e",
+      "content_hash": "c6760486",
       "version": "5.3.5"
     },
     {
@@ -2166,7 +2166,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.lazylibrarian/assets/lazylibrarian-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.lazylibrarian/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lazylibrarian/meta.json",
-      "content_hash": "75c2dd5d"
+      "content_hash": "d37b6874"
     },
     {
       "id": "by-roket.linuxserver.ldap-auth",
@@ -2186,7 +2186,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ldap-auth/assets/ldap-auth-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ldap-auth/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ldap-auth/meta.json",
-      "content_hash": "29510cdb",
+      "content_hash": "7ad983ea",
       "version": "3.4.8"
     },
     {
@@ -2207,7 +2207,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.libreoffice/assets/libreoffice-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.libreoffice/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.libreoffice/meta.json",
-      "content_hash": "7b21fb9f",
+      "content_hash": "2844f821",
       "version": "25.8.7"
     },
     {
@@ -2228,7 +2228,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.librespeed/assets/logo3.webp",
       "compose_url": "/apps/by-roket.linuxserver.librespeed/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.librespeed/meta.json",
-      "content_hash": "55ecd7c8",
+      "content_hash": "50e9f486",
       "version": "6.3.2"
     },
     {
@@ -2249,7 +2249,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.librewolf/assets/librewolf-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.librewolf/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.librewolf/meta.json",
-      "content_hash": "9d14ea04",
+      "content_hash": "9c155207",
       "version": "161.0.1"
     },
     {
@@ -2270,7 +2270,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.lidarr/assets/400.webp",
       "compose_url": "/apps/by-roket.linuxserver.lidarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lidarr/meta.json",
-      "content_hash": "6909a0e5",
+      "content_hash": "9908e17d",
       "version": "3.1.6"
     },
     {
@@ -2291,7 +2291,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.limnoria/assets/limnoria-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.limnoria/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.limnoria/meta.json",
-      "content_hash": "10d39d0a",
+      "content_hash": "23778864",
       "version": "2026.12.4"
     },
     {
@@ -2311,7 +2311,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.lm-studio/assets/lmstudio-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.lm-studio/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lm-studio/meta.json",
-      "content_hash": "45916281"
+      "content_hash": "03644ecd"
     },
     {
       "id": "by-roket.linuxserver.lollypop",
@@ -2331,7 +2331,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.lollypop/assets/lollypop-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.lollypop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lollypop/meta.json",
-      "content_hash": "b1216127",
+      "content_hash": "4ac2e246",
       "version": "1.4.49"
     },
     {
@@ -2351,7 +2351,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.lsio-api/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lsio-api/meta.json",
-      "content_hash": "93fb8dd6"
+      "content_hash": "04c3f9b9"
     },
     {
       "id": "by-roket.linuxserver.luanti",
@@ -2371,7 +2371,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.luanti/assets/minetest-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.luanti/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.luanti/meta.json",
-      "content_hash": "20437c98",
+      "content_hash": "ce568290",
       "version": "5.18.1"
     },
     {
@@ -2392,7 +2392,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.lychee/assets/lychee-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.lychee/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.lychee/meta.json",
-      "content_hash": "5be091f7",
+      "content_hash": "aeeaefbc",
       "version": "7.13.1"
     },
     {
@@ -2413,7 +2413,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mame/assets/mame-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.mame/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mame/meta.json",
-      "content_hash": "89e27ca8"
+      "content_hash": "3963ba89"
     },
     {
       "id": "by-roket.linuxserver.manyfold",
@@ -2433,7 +2433,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.manyfold/assets/manyfold-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.manyfold/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.manyfold/meta.json",
-      "content_hash": "5ef66d4b",
+      "content_hash": "11aa1f47",
       "version": "0.154.4"
     },
     {
@@ -2454,7 +2454,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mariadb/assets/mariadb-git.webp",
       "compose_url": "/apps/by-roket.linuxserver.mariadb/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mariadb/meta.json",
-      "content_hash": "f2c6dd1c",
+      "content_hash": "b58ff88b",
       "version": "11.8.10"
     },
     {
@@ -2475,8 +2475,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.mastodon/assets/mastodon-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.mastodon/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mastodon/meta.json",
-      "content_hash": "41cb64ad",
-      "version": "5.0.0"
+      "content_hash": "5b7dd33b",
+      "version": "5.0.1"
     },
     {
       "id": "by-roket.linuxserver.mediaelch",
@@ -2495,7 +2495,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mediaelch/assets/mediaelch-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.mediaelch/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mediaelch/meta.json",
-      "content_hash": "dff170f7",
+      "content_hash": "4b1edff9",
       "version": "2.12.0"
     },
     {
@@ -2516,8 +2516,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.medusa/assets/medusa-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.medusa/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.medusa/meta.json",
-      "content_hash": "bd47e9da",
-      "version": "1.0.27"
+      "content_hash": "fea203cd",
+      "version": "1.0.28"
     },
     {
       "id": "by-roket.linuxserver.melonds",
@@ -2537,7 +2537,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.melonds/assets/melonds-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.melonds/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.melonds/meta.json",
-      "content_hash": "90f6af62",
+      "content_hash": "7793620d",
       "version": "1.1.20261208"
     },
     {
@@ -2558,7 +2558,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.minetest/assets/minetest-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.minetest/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.minetest/meta.json",
-      "content_hash": "71be6b16",
+      "content_hash": "47d44225",
       "version": "5.10.0"
     },
     {
@@ -2579,7 +2579,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.minisatip/assets/minisatip-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.minisatip/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.minisatip/meta.json",
-      "content_hash": "70103d34",
+      "content_hash": "31ca806c",
       "version": "2.0.226"
     },
     {
@@ -2600,7 +2600,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.modmanager/assets/linuxserver-ls-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.modmanager/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.modmanager/meta.json",
-      "content_hash": "efc90388"
+      "content_hash": "97e80321"
     },
     {
       "id": "by-roket.linuxserver.modrinth",
@@ -2619,7 +2619,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.modrinth/assets/modrinth-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.modrinth/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.modrinth/meta.json",
-      "content_hash": "15103ed7",
+      "content_hash": "8cba9f7f",
       "version": "0.24.1"
     },
     {
@@ -2640,7 +2640,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.monica/assets/monica-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.monica/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.monica/meta.json",
-      "content_hash": "5cba35ff",
+      "content_hash": "72d9cc09",
       "version": "4.1.2"
     },
     {
@@ -2660,8 +2660,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.msedge/assets/edge-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.msedge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.msedge/meta.json",
-      "content_hash": "0fce8426",
-      "version": "158.0.4370"
+      "content_hash": "91335389",
+      "version": "159.0.4402"
     },
     {
       "id": "by-roket.linuxserver.mstream",
@@ -2681,7 +2681,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mstream/assets/mstream-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.mstream/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mstream/meta.json",
-      "content_hash": "d6afd73d",
+      "content_hash": "d2e8e267",
       "version": "6.35.1"
     },
     {
@@ -2701,7 +2701,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mullvad-browser/assets/mullvad-browser-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.mullvad-browser/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mullvad-browser/meta.json",
-      "content_hash": "dbd1244a",
+      "content_hash": "de89bd82",
       "version": "16.0.4"
     },
     {
@@ -2722,7 +2722,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mylar3/assets/mylar-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.mylar3/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mylar3/meta.json",
-      "content_hash": "18c5dbf6",
+      "content_hash": "42b9c42b",
       "version": "0.11.0"
     },
     {
@@ -2742,7 +2742,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.mysql-workbench/assets/mysql-workbench-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.mysql-workbench/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mysql-workbench/meta.json",
-      "content_hash": "af25da07",
+      "content_hash": "3a22971c",
       "version": "8.0.47"
     },
     {
@@ -2764,7 +2764,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.nano/assets/linuxserver-ls-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.nano/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nano/meta.json",
-      "content_hash": "74f3a42e",
+      "content_hash": "7f6fbc3a",
       "version": "21.2.20220522"
     },
     {
@@ -2786,7 +2786,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.nano-wallet/assets/linuxserver-ls-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.nano-wallet/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nano-wallet/meta.json",
-      "content_hash": "c942f9dd",
+      "content_hash": "ed04453a",
       "version": "1.3.2"
     },
     {
@@ -2807,7 +2807,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.netbootxyz/assets/netboot.xyz.gif",
       "compose_url": "/apps/by-roket.linuxserver.netbootxyz/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.netbootxyz/meta.json",
-      "content_hash": "b1673788",
+      "content_hash": "5aeb8394",
       "version": "0.7.3"
     },
     {
@@ -2828,7 +2828,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.netbox/assets/netbox-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.netbox/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.netbox/meta.json",
-      "content_hash": "990c3f01",
+      "content_hash": "def29100",
       "version": "4.7.7"
     },
     {
@@ -2849,8 +2849,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.nextcloud/assets/nextcloud-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.nextcloud/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nextcloud/meta.json",
-      "content_hash": "c91ed312",
-      "version": "35.0.3"
+      "content_hash": "aa26bcab",
+      "version": "35.0.4"
     },
     {
       "id": "by-roket.linuxserver.nginx",
@@ -2870,8 +2870,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.nginx/assets/nginx-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.nginx/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nginx/meta.json",
-      "content_hash": "9e627b0f",
-      "version": "1.30.8"
+      "content_hash": "21d4e5d0",
+      "version": "1.30.9"
     },
     {
       "id": "by-roket.linuxserver.ngircd",
@@ -2891,7 +2891,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ngircd/assets/ngircd-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ngircd/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ngircd/meta.json",
-      "content_hash": "4c76d310"
+      "content_hash": "1ea274fe"
     },
     {
       "id": "by-roket.linuxserver.nntp2nntp",
@@ -2911,7 +2911,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.nntp2nntp/assets/nntp2nntp.webp",
       "compose_url": "/apps/by-roket.linuxserver.nntp2nntp/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nntp2nntp/meta.json",
-      "content_hash": "4445c340",
+      "content_hash": "7e98ab5d",
       "version": "0.3.20230704"
     },
     {
@@ -2953,7 +2953,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.nzbget/assets/nzbget-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.nzbget/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nzbget/meta.json",
-      "content_hash": "521a06ed",
+      "content_hash": "5dfb6a5d",
       "version": "26.3.20261204"
     },
     {
@@ -2974,7 +2974,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.nzbhydra2/assets/hydra-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.nzbhydra2/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.nzbhydra2/meta.json",
-      "content_hash": "1d79d35d",
+      "content_hash": "b6dfff57",
       "version": "9.4.0"
     },
     {
@@ -2995,7 +2995,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.obsidian/assets/obsidian-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.obsidian/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.obsidian/meta.json",
-      "content_hash": "27300bb1",
+      "content_hash": "906e1e49",
       "version": "1.15.1"
     },
     {
@@ -3016,7 +3016,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ombi/assets/ombi.webp",
       "compose_url": "/apps/by-roket.linuxserver.ombi/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ombi/meta.json",
-      "content_hash": "34284a71",
+      "content_hash": "ea606264",
       "version": "4.53.10"
     },
     {
@@ -3036,7 +3036,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.onlyoffice/assets/onlyoffice-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.onlyoffice/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.onlyoffice/meta.json",
-      "content_hash": "028f4456",
+      "content_hash": "45b143fb",
       "version": "10.0.0"
     },
     {
@@ -3056,7 +3056,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.openshot/assets/openshot-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.openshot/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.openshot/meta.json",
-      "content_hash": "7f04594c",
+      "content_hash": "8c38b7a0",
       "version": "4.1.1"
     },
     {
@@ -3077,7 +3077,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.openssh-server/assets/openssh-server-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.openssh-server/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.openssh-server/meta.json",
-      "content_hash": "d51cf8c6"
+      "content_hash": "3cb03d13"
     },
     {
       "id": "by-roket.linuxserver.openvscode-server",
@@ -3097,7 +3097,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.openvscode-server/assets/openvscode-server-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.openvscode-server/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.openvscode-server/meta.json",
-      "content_hash": "c8cf9399",
+      "content_hash": "72cff208",
       "version": "1.109.5"
     },
     {
@@ -3117,7 +3117,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.opera/assets/opera-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.opera/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.opera/meta.json",
-      "content_hash": "d52ea070",
+      "content_hash": "a5037fdd",
       "version": "142.0.6098"
     },
     {
@@ -3138,7 +3138,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.orcaslicer/assets/orcaslicer-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.orcaslicer/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.orcaslicer/meta.json",
-      "content_hash": "068670a8",
+      "content_hash": "6e59ffcd",
       "version": "2.5.3"
     },
     {
@@ -3159,7 +3159,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.oscam/assets/oscam-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.oscam/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.oscam/meta.json",
-      "content_hash": "d379fd71"
+      "content_hash": "f2c5203c"
     },
     {
       "id": "by-roket.linuxserver.overseerr",
@@ -3179,7 +3179,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.overseerr/assets/overseerr.webp",
       "compose_url": "/apps/by-roket.linuxserver.overseerr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.overseerr/meta.json",
-      "content_hash": "675478db",
+      "content_hash": "70a7fea2",
       "version": "1.33.2"
     },
     {
@@ -3200,7 +3200,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pairdrop/assets/android-chrome-512x512.webp",
       "compose_url": "/apps/by-roket.linuxserver.pairdrop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pairdrop/meta.json",
-      "content_hash": "c4416e64",
+      "content_hash": "fa10d055",
       "version": "1.11.3"
     },
     {
@@ -3220,7 +3220,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pcsx2/assets/pcsx2-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.pcsx2/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pcsx2/meta.json",
-      "content_hash": "016f4955",
+      "content_hash": "f1a3a925",
       "version": "2.8.2"
     },
     {
@@ -3240,7 +3240,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pelorus/assets/pelorus-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.pelorus/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pelorus/meta.json",
-      "content_hash": "2ff9b304",
+      "content_hash": "1170d78a",
       "version": "0.2.4"
     },
     {
@@ -3261,7 +3261,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.phpmyadmin/assets/phpmyadmin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.phpmyadmin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.phpmyadmin/meta.json",
-      "content_hash": "e53121bb",
+      "content_hash": "41fe377f",
       "version": "5.2.3"
     },
     {
@@ -3282,7 +3282,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pidgin/assets/pidgin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.pidgin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pidgin/meta.json",
-      "content_hash": "415567c9",
+      "content_hash": "e4b4acf6",
       "version": "2.14.14"
     },
     {
@@ -3303,7 +3303,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.piper/assets/piper-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.piper/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.piper/meta.json",
-      "content_hash": "db3e0a52",
+      "content_hash": "1d820ff7",
       "version": "2.5.5"
     },
     {
@@ -3324,7 +3324,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.piwigo/assets/piwigo-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.piwigo/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.piwigo/meta.json",
-      "content_hash": "2db04c13",
+      "content_hash": "80545b6a",
       "version": "16.5.0"
     },
     {
@@ -3345,7 +3345,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.planka/assets/planka-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.planka/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.planka/meta.json",
-      "content_hash": "5c17a9ff",
+      "content_hash": "3cc9cb12",
       "version": "2.3.1"
     },
     {
@@ -3366,7 +3366,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.plex/assets/plex-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.plex/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.plex/meta.json",
-      "content_hash": "0ce9fdbf",
+      "content_hash": "e4e51b77",
       "version": "1.43.6"
     },
     {
@@ -3387,7 +3387,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.plex-meta-manager/assets/plex-meta-manager-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.plex-meta-manager/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.plex-meta-manager/meta.json",
-      "content_hash": "659c7645",
+      "content_hash": "eaa0dac7",
       "version": "1.21.1"
     },
     {
@@ -3407,7 +3407,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ppsspp/assets/ppsspp-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ppsspp/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ppsspp/meta.json",
-      "content_hash": "ab4b455d",
+      "content_hash": "3fbeaa74",
       "version": "1.20.4"
     },
     {
@@ -3428,7 +3428,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.projectsend/assets/projectsend-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.projectsend/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.projectsend/meta.json",
-      "content_hash": "92e6509e"
+      "content_hash": "5d3887a9"
     },
     {
       "id": "by-roket.linuxserver.prowlarr",
@@ -3448,7 +3448,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.prowlarr/assets/prowlarr-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.prowlarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.prowlarr/meta.json",
-      "content_hash": "1db1cb2c",
+      "content_hash": "b1ad1117",
       "version": "3.1.0"
     },
     {
@@ -3469,7 +3469,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pwndrop/assets/pwndrop-logo-512.webp",
       "compose_url": "/apps/by-roket.linuxserver.pwndrop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pwndrop/meta.json",
-      "content_hash": "12acdf99",
+      "content_hash": "ad08a64e",
       "version": "1.0.1"
     },
     {
@@ -3489,7 +3489,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pycharm/assets/pycharm-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.pycharm/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pycharm/meta.json",
-      "content_hash": "5644078b",
+      "content_hash": "b2ab6d17",
       "version": "2026.3.1"
     },
     {
@@ -3510,7 +3510,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pydio-cells/assets/pydio-cells-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.pydio-cells/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pydio-cells/meta.json",
-      "content_hash": "462df521",
+      "content_hash": "fac9ada9",
       "version": "5.1.2"
     },
     {
@@ -3531,7 +3531,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pyload-ng/assets/pyload-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.pyload-ng/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pyload-ng/meta.json",
-      "content_hash": "acb14884",
+      "content_hash": "d249e7ce",
       "version": "0.5.0"
     },
     {
@@ -3552,7 +3552,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.pylon/assets/screenshot02.webp",
       "compose_url": "/apps/by-roket.linuxserver.pylon/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.pylon/meta.json",
-      "content_hash": "c4b2bf6a",
+      "content_hash": "e6354d14",
       "version": "2.10.0"
     },
     {
@@ -3573,7 +3573,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.python/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.python/meta.json",
-      "content_hash": "a9961290",
+      "content_hash": "06897765",
       "version": "3.13.1"
     },
     {
@@ -3594,7 +3594,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.qbittorrent/assets/qbittorrent-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.qbittorrent/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.qbittorrent/meta.json",
-      "content_hash": "27d801b7",
+      "content_hash": "017eebbf",
       "version": "5.3.1"
     },
     {
@@ -3615,7 +3615,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.qdirstat/assets/qdirstat-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.qdirstat/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.qdirstat/meta.json",
-      "content_hash": "ed14b43c",
+      "content_hash": "5bd04324",
       "version": "2.0.1"
     },
     {
@@ -3636,7 +3636,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.qemu-static/assets/qemu-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.qemu-static/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.qemu-static/meta.json",
-      "content_hash": "1ff5e76e",
+      "content_hash": "503b9175",
       "version": "10.0.13"
     },
     {
@@ -3657,7 +3657,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.quassel-core/assets/default-icon.svg",
       "compose_url": "/apps/by-roket.linuxserver.quassel-core/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.quassel-core/meta.json",
-      "content_hash": "ebe5d111",
+      "content_hash": "a96da81d",
       "version": "0.14.0"
     },
     {
@@ -3678,7 +3678,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.quassel-web/assets/quassel-web-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.quassel-web/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.quassel-web/meta.json",
-      "content_hash": "87007f2b"
+      "content_hash": "1a31d407"
     },
     {
       "id": "by-roket.linuxserver.radarr",
@@ -3698,7 +3698,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.radarr/assets/radarr.webp",
       "compose_url": "/apps/by-roket.linuxserver.radarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.radarr/meta.json",
-      "content_hash": "5ad96187",
+      "content_hash": "e2c679ea",
       "version": "7.0.3"
     },
     {
@@ -3719,7 +3719,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.raneto/assets/raneto-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.raneto/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.raneto/meta.json",
-      "content_hash": "a8ae0842",
+      "content_hash": "c7246686",
       "version": "0.18.1"
     },
     {
@@ -3740,7 +3740,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.rawtherapee/assets/rawtherapee-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.rawtherapee/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.rawtherapee/meta.json",
-      "content_hash": "a4b7e43f",
+      "content_hash": "5416382a",
       "version": "5.13.20261204"
     },
     {
@@ -3761,7 +3761,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.rdesktop/assets/rdesktop.webp",
       "compose_url": "/apps/by-roket.linuxserver.rdesktop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.rdesktop/meta.json",
-      "content_hash": "555d4d8b"
+      "content_hash": "acd6fcad"
     },
     {
       "id": "by-roket.linuxserver.readme-sync",
@@ -3781,7 +3781,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.readme-sync/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.readme-sync/meta.json",
-      "content_hash": "3f641570"
+      "content_hash": "914bac39"
     },
     {
       "id": "by-roket.linuxserver.remmina",
@@ -3801,7 +3801,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.remmina/assets/remmina-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.remmina/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.remmina/meta.json",
-      "content_hash": "5e3018d7",
+      "content_hash": "7e1b596a",
       "version": "1.4.43"
     },
     {
@@ -3823,7 +3823,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.requestrr/assets/requestrr_discord_Icon_512.webp",
       "compose_url": "/apps/by-roket.linuxserver.requestrr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.requestrr/meta.json",
-      "content_hash": "252b0abc",
+      "content_hash": "bfb2ecf8",
       "version": "2.1.2"
     },
     {
@@ -3844,7 +3844,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.resilio-sync/assets/resilio-sync-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.resilio-sync/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.resilio-sync/meta.json",
-      "content_hash": "f8bfe03c",
+      "content_hash": "dd1d82e0",
       "version": "3.1.2"
     },
     {
@@ -3865,7 +3865,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.retroarch/assets/retroarch-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.retroarch/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.retroarch/meta.json",
-      "content_hash": "537dcaae",
+      "content_hash": "6cfca3df",
       "version": "1.22.2"
     },
     {
@@ -3886,7 +3886,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.rpcs3/assets/rpcs3-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.rpcs3/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.rpcs3/meta.json",
-      "content_hash": "5b51c123"
+      "content_hash": "240fac18"
     },
     {
       "id": "by-roket.linuxserver.rsnapshot",
@@ -3906,7 +3906,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.rsnapshot/assets/rsnapshot.webp",
       "compose_url": "/apps/by-roket.linuxserver.rsnapshot/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.rsnapshot/meta.json",
-      "content_hash": "df0e218f",
+      "content_hash": "e1cfde94",
       "version": "1.4.5"
     },
     {
@@ -3927,7 +3927,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.rustdesk/assets/rustdesk-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.rustdesk/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.rustdesk/meta.json",
-      "content_hash": "547d3a39",
+      "content_hash": "d24cd889",
       "version": "1.5.5"
     },
     {
@@ -3948,7 +3948,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.sabnzbd/assets/sabnzbd-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.sabnzbd/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sabnzbd/meta.json",
-      "content_hash": "72b0594d",
+      "content_hash": "87d04547",
       "version": "5.1.3"
     },
     {
@@ -3968,7 +3968,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.scummvm/assets/scummvm-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.scummvm/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.scummvm/meta.json",
-      "content_hash": "d6652457",
+      "content_hash": "87a0b12f",
       "version": "2026.4.0"
     },
     {
@@ -3989,7 +3989,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.sealskin/assets/sealskin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.sealskin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sealskin/meta.json",
-      "content_hash": "d5940474",
+      "content_hash": "63803599",
       "version": "0.5.3"
     },
     {
@@ -4010,7 +4010,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.series-troxide/assets/series-troxide-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.series-troxide/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.series-troxide/meta.json",
-      "content_hash": "6de5c1ed",
+      "content_hash": "dc010f82",
       "version": "0.5.1"
     },
     {
@@ -4030,7 +4030,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.shadps4/assets/shadps4-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.shadps4/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.shadps4/meta.json",
-      "content_hash": "7a80b7a7"
+      "content_hash": "4996d4e7"
     },
     {
       "id": "by-roket.linuxserver.shotcut",
@@ -4049,7 +4049,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.shotcut/assets/shotcut-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.shotcut/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.shotcut/meta.json",
-      "content_hash": "e1d7e5a8",
+      "content_hash": "044e195e",
       "version": "26.11.15"
     },
     {
@@ -4070,7 +4070,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.sickchill/assets/sickchill-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.sickchill/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sickchill/meta.json",
-      "content_hash": "6ae9ec9d",
+      "content_hash": "377425bd",
       "version": "2024.3.1"
     },
     {
@@ -4091,8 +4091,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.sickgear/assets/sickgear-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.sickgear/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sickgear/meta.json",
-      "content_hash": "0c68f06f",
-      "version": "3.37.11"
+      "content_hash": "84e94cd4",
+      "version": "3.37.12"
     },
     {
       "id": "by-roket.linuxserver.signal",
@@ -4111,7 +4111,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.signal/assets/signal-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.signal/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.signal/meta.json",
-      "content_hash": "64a598d3",
+      "content_hash": "884db09a",
       "version": "8.37.0"
     },
     {
@@ -4132,7 +4132,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.smokeping/assets/smokeping-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.smokeping/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.smokeping/meta.json",
-      "content_hash": "db7e37e6",
+      "content_hash": "a190c66d",
       "version": "2.9.0"
     },
     {
@@ -4153,7 +4153,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.snapdrop/assets/logo_transparent_512x512.webp",
       "compose_url": "/apps/by-roket.linuxserver.snapdrop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.snapdrop/meta.json",
-      "content_hash": "f2a7070d"
+      "content_hash": "e56c338d"
     },
     {
       "id": "by-roket.linuxserver.snipe-it",
@@ -4173,7 +4173,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.snipe-it/assets/snipe-it-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.snipe-it/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.snipe-it/meta.json",
-      "content_hash": "98b9587b",
+      "content_hash": "c9c3b1f3",
       "version": "7.1.15"
     },
     {
@@ -4194,7 +4194,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.socket-proxy/assets/docker-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.socket-proxy/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.socket-proxy/meta.json",
-      "content_hash": "015934e4",
+      "content_hash": "889822f7",
       "version": "3.4.9"
     },
     {
@@ -4215,7 +4215,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.sonarr/assets/sonarr-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.sonarr/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sonarr/meta.json",
-      "content_hash": "e2fad9d9",
+      "content_hash": "0aca02c8",
       "version": "4.0.20"
     },
     {
@@ -4236,7 +4236,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.speedtest-tracker/assets/speedtest-tracker-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.speedtest-tracker/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.speedtest-tracker/meta.json",
-      "content_hash": "f18fd749",
+      "content_hash": "242abe2f",
       "version": "1.15.3"
     },
     {
@@ -4257,7 +4257,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.spotube/assets/spotube-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.spotube/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.spotube/meta.json",
-      "content_hash": "286929ba",
+      "content_hash": "fdedd130",
       "version": "6.2.0"
     },
     {
@@ -4278,7 +4278,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.sqlitebrowser/assets/sqlitebrowser-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.sqlitebrowser/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sqlitebrowser/meta.json",
-      "content_hash": "e8db68e5",
+      "content_hash": "6f5874d2",
       "version": "3.13.1"
     },
     {
@@ -4298,7 +4298,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.steam/assets/steam-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.steam/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.steam/meta.json",
-      "content_hash": "3dd6267b"
+      "content_hash": "57e1fe2c"
     },
     {
       "id": "by-roket.linuxserver.steamos",
@@ -4317,7 +4317,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.steamos/assets/steamos-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.steamos/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.steamos/meta.json",
-      "content_hash": "fe4e8cd9"
+      "content_hash": "8f7fee2f"
     },
     {
       "id": "by-roket.linuxserver.swag",
@@ -4337,7 +4337,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.swag/assets/swag.gif",
       "compose_url": "/apps/by-roket.linuxserver.swag/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.swag/meta.json",
-      "content_hash": "79b06abf",
+      "content_hash": "9bc0ec4e",
       "version": "5.11.0"
     },
     {
@@ -4358,7 +4358,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.synclounge/assets/synclounge-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.synclounge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.synclounge/meta.json",
-      "content_hash": "8a370555",
+      "content_hash": "3b531dbe",
       "version": "5.2.35"
     },
     {
@@ -4379,7 +4379,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.syncthing/assets/syncthing-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.syncthing/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.syncthing/meta.json",
-      "content_hash": "92ebdbe6",
+      "content_hash": "35b400bc",
       "version": "2.2.0"
     },
     {
@@ -4400,7 +4400,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.syslog-ng/assets/syslog-ng-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.syslog-ng/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.syslog-ng/meta.json",
-      "content_hash": "68a1fa61",
+      "content_hash": "762d9fda",
       "version": "4.11.0"
     },
     {
@@ -4421,7 +4421,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.tautulli/assets/tautulli-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.tautulli/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.tautulli/meta.json",
-      "content_hash": "84646469",
+      "content_hash": "93b4947c",
       "version": "2.19.2"
     },
     {
@@ -4442,7 +4442,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.telegram/assets/telegram-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.telegram/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.telegram/meta.json",
-      "content_hash": "2e6db71a",
+      "content_hash": "921dfff1",
       "version": "7.5.2"
     },
     {
@@ -4462,7 +4462,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.tester/assets/12324908.webp",
       "compose_url": "/apps/by-roket.linuxserver.tester/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.tester/meta.json",
-      "content_hash": "71f707bd"
+      "content_hash": "16404b24"
     },
     {
       "id": "by-roket.linuxserver.thelounge",
@@ -4482,7 +4482,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.thelounge/assets/linuxserver-ls-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.thelounge/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.thelounge/meta.json",
-      "content_hash": "02d70cf5",
+      "content_hash": "b1b523da",
       "version": "4.5.2"
     },
     {
@@ -4503,7 +4503,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.thunderbird/assets/thunderbird-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.thunderbird/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.thunderbird/meta.json",
-      "content_hash": "2bb4a993",
+      "content_hash": "793a2cc1",
       "version": "1140.17.0"
     },
     {
@@ -4524,7 +4524,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.transmission/assets/transmission.webp",
       "compose_url": "/apps/by-roket.linuxserver.transmission/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.transmission/meta.json",
-      "content_hash": "6bf6eeef",
+      "content_hash": "258d62fc",
       "version": "4.1.4"
     },
     {
@@ -4545,7 +4545,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.tvheadend/assets/tvheadend-big.webp",
       "compose_url": "/apps/by-roket.linuxserver.tvheadend/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.tvheadend/meta.json",
-      "content_hash": "d09793d8"
+      "content_hash": "6a1cd443"
     },
     {
       "id": "by-roket.linuxserver.ubooquity",
@@ -4565,7 +4565,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ubooquity/assets/ubooquity-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.ubooquity/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ubooquity/meta.json",
-      "content_hash": "5c9fb6dd",
+      "content_hash": "dfe3fb63",
       "version": "3.1.0"
     },
     {
@@ -4586,7 +4586,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.ungoogled-chromium/assets/ungoogled-chromium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.ungoogled-chromium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.ungoogled-chromium/meta.json",
-      "content_hash": "79a923c1",
+      "content_hash": "144aa820",
       "version": "156.0.8078"
     },
     {
@@ -4607,7 +4607,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.unifi-controller/assets/unifi-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.unifi-controller/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.unifi-controller/meta.json",
-      "content_hash": "4517833b",
+      "content_hash": "aa36f1c0",
       "version": "8.0.24"
     },
     {
@@ -4628,7 +4628,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.unifi-network-application/assets/unifi-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.unifi-network-application/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.unifi-network-application/meta.json",
-      "content_hash": "963b7cd0",
+      "content_hash": "0322aec1",
       "version": "10.6.109"
     },
     {
@@ -4649,7 +4649,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.unrar/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.unrar/meta.json",
-      "content_hash": "1044da38",
+      "content_hash": "19e1f5c5",
       "version": "7.0.9"
     },
     {
@@ -4670,7 +4670,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.vivaldi/assets/vivaldi-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.vivaldi/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.vivaldi/meta.json",
-      "content_hash": "ad0e9dd4",
+      "content_hash": "a85b2c2d",
       "version": "8.3.4191"
     },
     {
@@ -4691,7 +4691,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.vlc/assets/vlc-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.vlc/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.vlc/meta.json",
-      "content_hash": "98875d09",
+      "content_hash": "e8840ab9",
       "version": "3.0.24"
     },
     {
@@ -4712,7 +4712,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.vscode/assets/vscode-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.vscode/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.vscode/meta.json",
-      "content_hash": "a4c96c61",
+      "content_hash": "304d577d",
       "version": "1.149.1"
     },
     {
@@ -4733,7 +4733,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.vscodium/assets/vscodium-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.vscodium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.vscodium/meta.json",
-      "content_hash": "1056101c",
+      "content_hash": "1f91ad69",
       "version": "1.143.17232"
     },
     {
@@ -4754,7 +4754,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.vscodium-web/assets/vscodium-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.vscodium-web/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.vscodium-web/meta.json",
-      "content_hash": "714f94ac",
+      "content_hash": "45b3d083",
       "version": "1.143.17232"
     },
     {
@@ -4775,7 +4775,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.webcord/assets/webcord-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.webcord/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.webcord/meta.json",
-      "content_hash": "75f7917a",
+      "content_hash": "3decdf59",
       "version": "4.14.0"
     },
     {
@@ -4796,7 +4796,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.webgrabplus/assets/EPG_fading.webp",
       "compose_url": "/apps/by-roket.linuxserver.webgrabplus/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.webgrabplus/meta.json",
-      "content_hash": "5aa7eb57",
+      "content_hash": "2fe5fcbc",
       "version": "5.6.1"
     },
     {
@@ -4816,7 +4816,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.webstation/assets/webstation-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.webstation/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.webstation/meta.json",
-      "content_hash": "9902054f",
+      "content_hash": "d3e6db4c",
       "version": "0.17.0-romm"
     },
     {
@@ -4837,7 +4837,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.webtop/assets/webtop-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.webtop/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.webtop/meta.json",
-      "content_hash": "c91c795e"
+      "content_hash": "4fa6c97b"
     },
     {
       "id": "by-roket.linuxserver.weixin",
@@ -4857,7 +4857,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.weixin/assets/weixin-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.weixin/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.weixin/meta.json",
-      "content_hash": "71a6f9e8"
+      "content_hash": "3be8e7dd"
     },
     {
       "id": "by-roket.linuxserver.wikijs",
@@ -4877,7 +4877,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.wikijs/assets/wikijs-full.svg",
       "compose_url": "/apps/by-roket.linuxserver.wikijs/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.wikijs/meta.json",
-      "content_hash": "ff47f4cb",
+      "content_hash": "1fc34f8a",
       "version": "2.5.317"
     },
     {
@@ -4897,7 +4897,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.winegui/assets/winegui-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.winegui/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.winegui/meta.json",
-      "content_hash": "8ba13139",
+      "content_hash": "044c487c",
       "version": "4.5.2"
     },
     {
@@ -4918,7 +4918,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.wireguard/assets/wireguard.svg",
       "compose_url": "/apps/by-roket.linuxserver.wireguard/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.wireguard/meta.json",
-      "content_hash": "f72c5f42",
+      "content_hash": "6961917d",
       "version": "1.0.20260223"
     },
     {
@@ -4939,7 +4939,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.wireshark/assets/wireshark-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.wireshark/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.wireshark/meta.json",
-      "content_hash": "fd936e8b",
+      "content_hash": "4c539914",
       "version": "4.6.10"
     },
     {
@@ -4959,7 +4959,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.wps-office/assets/wps-office-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.wps-office/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.wps-office/meta.json",
-      "content_hash": "b2019dd9",
+      "content_hash": "b38401d0",
       "version": "12.1.2"
     },
     {
@@ -4980,7 +4980,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.xbackbone/assets/xbackbone-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.xbackbone/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.xbackbone/meta.json",
-      "content_hash": "ca04f7fb",
+      "content_hash": "6065e8a4",
       "version": "3.8.2"
     },
     {
@@ -5001,7 +5001,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.xemu/assets/xemu-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.xemu/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.xemu/meta.json",
-      "content_hash": "d88850e7",
+      "content_hash": "daa2215d",
       "version": "0.8.134"
     },
     {
@@ -5022,7 +5022,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.xvfb/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.xvfb/meta.json",
-      "content_hash": "76c627ad"
+      "content_hash": "3ab899ff"
     },
     {
       "id": "by-roket.linuxserver.yaak",
@@ -5042,7 +5042,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.yaak/assets/yaak-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.yaak/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.yaak/meta.json",
-      "content_hash": "17c8d4e8",
+      "content_hash": "963f01a4",
       "version": "2026.9.1"
     },
     {
@@ -5063,7 +5063,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.your_spotify/assets/your_spotify-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.your_spotify/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.your_spotify/meta.json",
-      "content_hash": "75ce3103",
+      "content_hash": "e1579830",
       "version": "1.20.0"
     },
     {
@@ -5084,7 +5084,7 @@
       "thumbnail": "",
       "compose_url": "/apps/by-roket.linuxserver.yq/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.yq/meta.json",
-      "content_hash": "afe150ef",
+      "content_hash": "55d76c7d",
       "version": "3.4.3"
     },
     {
@@ -5105,7 +5105,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.zen/assets/zen-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.zen/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.zen/meta.json",
-      "content_hash": "5f9b72a0",
+      "content_hash": "6b2a2c25",
       "version": "1.25.1"
     },
     {
@@ -5126,7 +5126,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.znc/assets/znc-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.znc/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.znc/meta.json",
-      "content_hash": "c6fa44eb",
+      "content_hash": "34a73c3c",
       "version": "1.11.0"
     },
     {
@@ -5147,7 +5147,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.zotero/assets/zotero-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.zotero/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.zotero/meta.json",
-      "content_hash": "3b14b952",
+      "content_hash": "25371d8f",
       "version": "10.0.10"
     }
   ]

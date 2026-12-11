@@ -1,7 +1,7 @@
 name: linuxserver-mastodon
 services:
   mastodon:
-    image: linuxserver/mastodon:5.0.0@sha256:c6dbb300d0460ada2aa95129e7888c66a5ff7b1b6ea06c7f1eca73d34f9fda2c
+    image: linuxserver/mastodon:5.0.1@sha256:90c9f690bedec215ba8e01ca93eb0052e32403109124afb56f1356664481df08
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -93,5 +93,5 @@ x-casaos:
     zh_TW: Mastodon（LinuxServer.io）
   id: by-roket.linuxserver.mastodon
   port_map: '80'
-  version: 5.0.0
+  version: 5.0.1
   index: /

@@ -12,13 +12,13 @@
   "title": "Nginx (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.nginx",
-  "version": "1.30.8",
+  "version": "1.30.9",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 56730294,
-    "arm64": 57315984
+    "amd64": 56704799,
+    "arm64": 57278775
   }
 }

@@ -12,13 +12,13 @@
   "title": "Helium (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.helium",
-  "version": "0.22.7",
+  "version": "0.23.1",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 718992199,
-    "arm64": 686772392
+    "amd64": 719992396,
+    "arm64": 689357037
   }
 }

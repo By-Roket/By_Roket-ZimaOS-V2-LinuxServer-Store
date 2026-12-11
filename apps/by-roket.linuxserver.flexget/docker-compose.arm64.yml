@@ -1,7 +1,7 @@
 name: linuxserver-flexget
 services:
   flexget:
-    image: linuxserver/flexget:3.22.19@sha256:d53b2cb3a192d87ce1132aae1f3e4c6f74072f5a0b63933b68cb3b987095bba7
+    image: linuxserver/flexget:3.22.20@sha256:32c568cb4cbe7b3abaf81da115ed683a5d9510ecc0fbb90418d1725c30c837ee
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,5 +56,5 @@ x-casaos:
     zh_TW: Flexget（LinuxServer.io）
   id: by-roket.linuxserver.flexget
   port_map: '5050'
-  version: 3.22.19
+  version: 3.22.20
   index: /
