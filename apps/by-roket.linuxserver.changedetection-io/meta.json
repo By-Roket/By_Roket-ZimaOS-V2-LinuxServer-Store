@@ -12,13 +12,13 @@
   "title": "Changedetection. Io (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.changedetection-io",
-  "version": "0.71.2",
+  "version": "0.71.3",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 325445765,
-    "arm64": 320243796
+    "amd64": 334849974,
+    "arm64": 329677758
   }
 }

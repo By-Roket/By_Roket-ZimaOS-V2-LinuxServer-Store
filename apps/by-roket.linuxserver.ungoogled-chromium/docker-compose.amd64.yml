@@ -1,7 +1,7 @@
 name: linuxserver-ungoogled-chromium
 services:
   ungoogled-chromium:
-    image: linuxserver/ungoogled-chromium:156.0.8078@sha256:5bcdf5c2a27dd0aa8a21eedbf7498363de10cf1df740afb0b7d73e74210676da
+    image: linuxserver/ungoogled-chromium:159.0.8154@sha256:4ae5dbab3cdf2dca3b1f72fe483d2f867197b7746a14d175d9f34d01bb90cf5d
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Ungoogled chromium（LinuxServer.io）
   id: by-roket.linuxserver.ungoogled-chromium
   port_map: '3000'
-  version: 156.0.8078
+  version: 159.0.8154
   index: /
