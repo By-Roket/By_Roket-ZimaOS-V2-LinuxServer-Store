@@ -1,7 +1,7 @@
 name: linuxserver-transmission
 services:
   transmission:
-    image: linuxserver/transmission:4.1.4@sha256:48ef9dd6e3d7e48de55d43cc1e16fd6e9ea269a2f06c0593a3ecbd74755fd387
+    image: linuxserver/transmission:4.1.5@sha256:906d88f5be2332c924c3caf0e67e182d626d61127d5f692625fddec68171123a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -66,6 +66,6 @@ x-casaos:
     zh_CN: Transmission（LinuxServer.io）
     zh_TW: Transmission（LinuxServer.io）
   id: by-roket.linuxserver.transmission
-  version: 4.1.4
+  version: 4.1.5
   index: /
   port_map: '9091'

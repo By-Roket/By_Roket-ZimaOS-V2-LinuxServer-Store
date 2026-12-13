@@ -12,13 +12,13 @@
   "title": "Sickgear (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.sickgear",
-  "version": "3.37.12",
+  "version": "3.37.13",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 75688959,
-    "arm64": 74325409
+    "amd64": 75689666,
+    "arm64": 74326737
   }
 }

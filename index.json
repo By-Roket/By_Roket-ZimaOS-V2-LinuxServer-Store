@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T18:31:18Z",
+  "updated_at": "2026-12-13T17:59:31Z",
   "app_count": 249,
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "apps": [
@@ -908,7 +908,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.dogwalk/assets/dogwalk-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.dogwalk/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.dogwalk/meta.json",
-      "content_hash": "7fd445f9"
+      "content_hash": "c141a021"
     },
     {
       "id": "by-roket.linuxserver.dokuwiki",
@@ -1464,8 +1464,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.freecad/assets/freecad-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.freecad/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.freecad/meta.json",
-      "content_hash": "35c9defe",
-      "version": "26.3.20261204"
+      "content_hash": "0201c531",
+      "version": "26.3.20261213"
     },
     {
       "id": "by-roket.linuxserver.freetube",
@@ -2517,8 +2517,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.medusa/assets/medusa-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.medusa/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.medusa/meta.json",
-      "content_hash": "fea203cd",
-      "version": "1.0.28"
+      "content_hash": "e5ac8b0e",
+      "version": "1.0.29"
     },
     {
       "id": "by-roket.linuxserver.melonds",
@@ -2580,8 +2580,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.minisatip/assets/minisatip-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.minisatip/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.minisatip/meta.json",
-      "content_hash": "31ca806c",
-      "version": "2.0.226"
+      "content_hash": "f5444b38",
+      "version": "2.0.227"
     },
     {
       "id": "by-roket.linuxserver.modmanager",
@@ -2696,13 +2696,14 @@
       "author": "WisdomSky",
       "developer": "LinuxServer.io",
       "architectures": [
-        "amd64"
+        "amd64",
+        "arm64"
       ],
       "icon": "/apps/by-roket.linuxserver.mullvad-browser/assets/icon.png",
       "thumbnail": "/apps/by-roket.linuxserver.mullvad-browser/assets/mullvad-browser-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.mullvad-browser/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.mullvad-browser/meta.json",
-      "content_hash": "de89bd82",
+      "content_hash": "d6eb48f5",
       "version": "16.0.4"
     },
     {
@@ -4031,7 +4032,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.shadps4/assets/shadps4-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.shadps4/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.shadps4/meta.json",
-      "content_hash": "4996d4e7"
+      "content_hash": "9aef79fd"
     },
     {
       "id": "by-roket.linuxserver.shotcut",
@@ -4092,8 +4093,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.sickgear/assets/sickgear-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.sickgear/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sickgear/meta.json",
-      "content_hash": "84e94cd4",
-      "version": "3.37.12"
+      "content_hash": "73a137f8",
+      "version": "3.37.13"
     },
     {
       "id": "by-roket.linuxserver.signal",
@@ -4525,8 +4526,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.transmission/assets/transmission.webp",
       "compose_url": "/apps/by-roket.linuxserver.transmission/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.transmission/meta.json",
-      "content_hash": "258d62fc",
-      "version": "4.1.4"
+      "content_hash": "38af729e",
+      "version": "4.1.5"
     },
     {
       "id": "by-roket.linuxserver.tvheadend",
@@ -4916,10 +4917,10 @@
         "arm64"
       ],
       "icon": "/apps/by-roket.linuxserver.wireguard/assets/icon.svg",
-      "thumbnail": "/apps/by-roket.linuxserver.wireguard/assets/wireguard.svg",
+      "thumbnail": "/apps/by-roket.linuxserver.wireguard/assets/default-icon.svg",
       "compose_url": "/apps/by-roket.linuxserver.wireguard/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.wireguard/meta.json",
-      "content_hash": "6961917d",
+      "content_hash": "62fab184",
       "version": "1.0.20260223"
     },
     {
