@@ -1,7 +1,7 @@
 name: linuxserver-dogwalk
 services:
   dogwalk:
-    image: linuxserver/dogwalk:version-9b321104
+    image: linuxserver/dogwalk:version-bfe1f5ac
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -237,5 +237,5 @@ x-casaos:
   category: Others
   id: by-roket.linuxserver.dogwalk
   port_map: '3000'
-  version: version-9b321104
+  version: version-bfe1f5ac
   index: /

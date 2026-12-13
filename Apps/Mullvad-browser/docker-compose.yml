@@ -48,6 +48,7 @@ services:
 x-casaos:
   architectures:
   - amd64
+  - arm64
   main: mullvad-browser
   description:
     en_US: The Mullvad Browser is a privacy-focused web browser developed in a collaboration
