@@ -1,7 +1,7 @@
 name: linuxserver-altus
 services:
   altus:
-    image: linuxserver/altus:5.10.0@sha256:48dd5cb914aa57a8308fe80aacefddaeac52d8a1d851b74fad4a341cf2638bf0
+    image: linuxserver/altus:5.11.0@sha256:d058e79399cbc127583c29946ee27a04e158447977e3bd492fbd9d21873f50d1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Altus（LinuxServer.io）
   id: by-roket.linuxserver.altus
   port_map: '3000'
-  version: 5.10.0
+  version: 5.11.0
   index: /

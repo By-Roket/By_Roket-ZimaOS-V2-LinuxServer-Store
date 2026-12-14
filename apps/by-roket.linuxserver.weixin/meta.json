@@ -12,13 +12,13 @@
   "title": "Weixin (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.weixin",
-  "version": "version-f87dcb7d",
+  "version": "version-effdcfc4",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1087811678,
-    "arm64": 1061707741
+    "amd64": 1093348909,
+    "arm64": 1067252187
   }
 }
