@@ -1,7 +1,7 @@
 name: linuxserver-kimai
 services:
   kimai:
-    image: linuxserver/kimai:2.74.0@sha256:cd961a1529f2e33ad0be9c2459ac8f9f21abd446b017f78a53129d22fc04d702
+    image: linuxserver/kimai:2.75.0@sha256:ec5f3b0bc4d7ea2c0a6e86169416077f7b0c3db73b9060d4f430fe2f1f480fc1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -56,5 +56,5 @@ x-casaos:
     zh_TW: Kimai（LinuxServer.io）
   id: by-roket.linuxserver.kimai
   port_map: '80'
-  version: 2.74.0
+  version: 2.75.0
   index: /

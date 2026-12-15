@@ -1,7 +1,7 @@
 name: linuxserver-healthchecks
 services:
   healthchecks:
-    image: linuxserver/healthchecks:5.0.3@sha256:619ca0f6b98bb1255d82d62c48dd4599146ecda9e2c48514f33b6a269a3f9718
+    image: linuxserver/healthchecks:5.1.20261215@sha256:af5aa36177aef715ba7f924a6710c2891d05001cd6b573ce642865a44b078d0f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -71,5 +71,5 @@ x-casaos:
     zh_TW: Healthchecks（LinuxServer.io）
   id: by-roket.linuxserver.healthchecks
   port_map: '8000'
-  version: 5.0.3
+  version: 5.1.20261215
   index: /
