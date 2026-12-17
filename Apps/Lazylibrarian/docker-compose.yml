@@ -1,7 +1,7 @@
 name: linuxserver-lazylibrarian
 services:
   lazylibrarian:
-    image: linuxserver/lazylibrarian:version-a0144759
+    image: linuxserver/lazylibrarian:version-1683fd81
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -282,5 +282,5 @@ x-casaos:
   category: Productivity
   id: by-roket.linuxserver.lazylibrarian
   port_map: '5299'
-  version: version-a0144759
+  version: version-1683fd81
   index: /
