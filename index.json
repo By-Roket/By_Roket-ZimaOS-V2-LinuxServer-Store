@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-17T10:03:57Z",
+  "updated_at": "2026-12-18T09:51:52Z",
   "app_count": 249,
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "apps": [
@@ -373,8 +373,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.bookstack/assets/bookstack-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.bookstack/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.bookstack/meta.json",
-      "content_hash": "b1ebe077",
-      "version": "26.12.20261215"
+      "content_hash": "ff3d3f45",
+      "version": "26.12.1"
     },
     {
       "id": "by-roket.linuxserver.brave",
@@ -394,8 +394,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.brave/assets/brave-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.brave/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.brave/meta.json",
-      "content_hash": "c3d6ad22",
-      "version": "1.101.63"
+      "content_hash": "4cbb0aef",
+      "version": "1.101.66"
     },
     {
       "id": "by-roket.linuxserver.budge",
@@ -519,8 +519,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.changedetection-io/assets/changedetection-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.changedetection-io/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.changedetection-io/meta.json",
-      "content_hash": "2d0c01cf",
-      "version": "0.71.3"
+      "content_hash": "90c5ffb8",
+      "version": "0.71.4"
     },
     {
       "id": "by-roket.linuxserver.chrome",
@@ -561,7 +561,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.chromium/assets/chromium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.chromium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.chromium/meta.json",
-      "content_hash": "07d0808d"
+      "content_hash": "bdffe7ee"
     },
     {
       "id": "by-roket.linuxserver.ci",
@@ -638,8 +638,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.code-server/assets/code-server-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.code-server/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.code-server/meta.json",
-      "content_hash": "460d9b37",
-      "version": "4.150.0"
+      "content_hash": "d37b7e16",
+      "version": "4.151.0"
     },
     {
       "id": "by-roket.linuxserver.cops",
@@ -1050,7 +1050,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.doublecommander/assets/doublecommander-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.doublecommander/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.doublecommander/meta.json",
-      "content_hash": "f3822c42"
+      "content_hash": "2cdff26d"
     },
     {
       "id": "by-roket.linuxserver.duckdns",
@@ -1402,8 +1402,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.flexget/assets/flexget-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.flexget/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.flexget/meta.json",
-      "content_hash": "dd76e76c",
-      "version": "3.22.22"
+      "content_hash": "0e3edf66",
+      "version": "3.22.23"
     },
     {
       "id": "by-roket.linuxserver.flycast",
@@ -1588,8 +1588,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.grav/assets/grav-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.grav/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.grav/meta.json",
-      "content_hash": "6afbc26f",
-      "version": "2.2.45"
+      "content_hash": "762bd36e",
+      "version": "2.2.46"
     },
     {
       "id": "by-roket.linuxserver.grocy",
@@ -1775,8 +1775,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.helium/assets/helium-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.helium/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.helium/meta.json",
-      "content_hash": "a6866fbb",
-      "version": "0.23.1"
+      "content_hash": "5bb67a2a",
+      "version": "0.23.3"
     },
     {
       "id": "by-roket.linuxserver.hishtory-server",
@@ -1899,8 +1899,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.jackett/assets/jackett-banner.webp",
       "compose_url": "/apps/by-roket.linuxserver.jackett/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.jackett/meta.json",
-      "content_hash": "128db661",
-      "version": "0.25.188"
+      "content_hash": "82d52f0e",
+      "version": "0.25.204"
     },
     {
       "id": "by-roket.linuxserver.jellyfin",
@@ -4093,8 +4093,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.sickgear/assets/sickgear-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.sickgear/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.sickgear/meta.json",
-      "content_hash": "115e6987",
-      "version": "3.38.1"
+      "content_hash": "bab935d2",
+      "version": "3.38.2"
     },
     {
       "id": "by-roket.linuxserver.signal",
@@ -4300,7 +4300,7 @@
       "thumbnail": "/apps/by-roket.linuxserver.steam/assets/steam-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.steam/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.steam/meta.json",
-      "content_hash": "3dd6267b"
+      "content_hash": "019a5689"
     },
     {
       "id": "by-roket.linuxserver.steamos",
@@ -4505,8 +4505,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.thunderbird/assets/thunderbird-logo.webp",
       "compose_url": "/apps/by-roket.linuxserver.thunderbird/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.thunderbird/meta.json",
-      "content_hash": "2bb4a993",
-      "version": "1140.17.0"
+      "content_hash": "e487dfa0",
+      "version": "1153.9.0"
     },
     {
       "id": "by-roket.linuxserver.transmission",
@@ -5148,8 +5148,8 @@
       "thumbnail": "/apps/by-roket.linuxserver.zotero/assets/zotero-icon.webp",
       "compose_url": "/apps/by-roket.linuxserver.zotero/docker-compose.yml",
       "meta_url": "/apps/by-roket.linuxserver.zotero/meta.json",
-      "content_hash": "3b14b952",
-      "version": "10.0.10"
+      "content_hash": "d67c19a2",
+      "version": "10.0.11"
     }
   ]
 }

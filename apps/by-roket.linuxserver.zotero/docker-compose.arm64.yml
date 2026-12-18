@@ -1,7 +1,7 @@
 name: linuxserver-zotero
 services:
   zotero:
-    image: linuxserver/zotero:10.0.10@sha256:83d8383463a8d403f73c111480d3b3d45b88f3e78433f0b4f48d63e36d3002ff
+    image: linuxserver/zotero:10.0.11@sha256:5a2eb5e19326567572ddb2063a8e438bc1efebcc387e154de92d9d158283ca4b
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Zotero（LinuxServer.io）
   id: by-roket.linuxserver.zotero
   port_map: '3000'
-  version: 10.0.10
+  version: 10.0.11
   index: /
