@@ -12,13 +12,13 @@
   "title": "Calibre (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.calibre",
-  "version": "9.20.0",
+  "version": "9.21.0",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 962837446,
-    "arm64": 935189170
+    "amd64": 976694491,
+    "arm64": 948522189
   }
 }
