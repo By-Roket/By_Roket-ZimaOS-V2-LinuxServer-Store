@@ -1,7 +1,7 @@
 name: linuxserver-kavita
 services:
   kavita:
-    image: linuxserver/kavita:0.9.1
+    image: linuxserver/kavita:0.9.2
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Kavita（LinuxServer.io）
   id: by-roket.linuxserver.kavita
   port_map: '5000'
-  version: 0.9.1
+  version: 0.9.2
   index: /

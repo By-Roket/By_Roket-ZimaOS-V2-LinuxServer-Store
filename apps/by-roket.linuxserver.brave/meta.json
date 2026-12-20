@@ -12,13 +12,13 @@
   "title": "Brave (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.brave",
-  "version": "1.101.66",
+  "version": "1.101.67",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 758950038,
-    "arm64": 736139235
+    "amd64": 759518603,
+    "arm64": 736144307
   }
 }
