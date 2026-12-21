@@ -1,7 +1,7 @@
 name: linuxserver-grocy
 services:
   grocy:
-    image: linuxserver/grocy:4.7.1
+    image: linuxserver/grocy:4.8.0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Grocy（LinuxServer.io）
   id: by-roket.linuxserver.grocy
   port_map: '80'
-  version: 4.7.1
+  version: 4.8.0
   index: /

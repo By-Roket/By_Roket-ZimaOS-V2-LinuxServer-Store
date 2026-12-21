@@ -12,13 +12,13 @@
   "title": "Rawtherapee (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.rawtherapee",
-  "version": "5.13.20261213",
+  "version": "5.13.20261220",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 672210973,
-    "arm64": 645952091
+    "amd64": 672980121,
+    "arm64": 646764706
   }
 }

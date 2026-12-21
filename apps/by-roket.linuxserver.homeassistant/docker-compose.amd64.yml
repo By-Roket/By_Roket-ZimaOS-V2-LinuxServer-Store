@@ -1,7 +1,7 @@
 name: linuxserver-homeassistant
 services:
   homeassistant:
-    image: linuxserver/homeassistant:2026.12.2@sha256:acfcb49bcbd87db1b325ecd177827461f342a28fa604a75aa4a0f9c0f69a56e1
+    image: linuxserver/homeassistant:2026.12.3@sha256:16e988b4d348edeb8169c57c659595467901bc6d2c53cac0701d22dbb1980440
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Homeassistant（LinuxServer.io）
   id: by-roket.linuxserver.homeassistant
   port_map: '8123'
-  version: 2026.12.2
+  version: 2026.12.3
   index: /
