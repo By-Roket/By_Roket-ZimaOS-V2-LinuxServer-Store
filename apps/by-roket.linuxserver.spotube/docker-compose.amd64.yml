@@ -1,7 +1,7 @@
 name: linuxserver-spotube
 services:
   spotube:
-    image: linuxserver/spotube:6.2.0@sha256:14c83d529f39470c8623f7f38841df8b759d43e5716cefa1eb76e5338bb5e5d3
+    image: linuxserver/spotube:6.3.0@sha256:7ae627ae026e498fa883871c71f9f672b128d5d81fa393933538e6322d972157
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Spotube（LinuxServer.io）
   id: by-roket.linuxserver.spotube
   port_map: '3000'
-  version: 6.2.0
+  version: 6.3.0
   index: /

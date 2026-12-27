@@ -1,7 +1,7 @@
 name: linuxserver-gimp
 services:
   gimp:
-    image: linuxserver/gimp:version-7129680d
+    image: linuxserver/gimp:version-7a24b59a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Gimp（LinuxServer.io）
   id: by-roket.linuxserver.gimp
   port_map: '3000'
-  version: version-7129680d
+  version: version-7a24b59a
   index: /

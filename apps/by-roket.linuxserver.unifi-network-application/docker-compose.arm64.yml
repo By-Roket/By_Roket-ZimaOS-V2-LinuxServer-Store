@@ -1,7 +1,7 @@
 name: linuxserver-unifi-network-application
 services:
   unifi-network-application:
-    image: linuxserver/unifi-network-application:10.6.109@sha256:3ba563000d3e553b482d393e699e631bfdaaad8d6a836a514917ce15aa8509dd
+    image: linuxserver/unifi-network-application:10.6.111@sha256:989bc09b2ddfc2f092222dc573bba3cb91c8d744a6196f315fb6803533498711
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -82,5 +82,5 @@ x-casaos:
     zh_TW: Unifi network-application（LinuxServer.io）
   id: by-roket.linuxserver.unifi-network-application
   port_map: '8080'
-  version: 10.6.109
+  version: 10.6.111
   index: /

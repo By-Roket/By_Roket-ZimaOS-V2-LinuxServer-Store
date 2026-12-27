@@ -1,7 +1,7 @@
 name: linuxserver-webcord
 services:
   webcord:
-    image: linuxserver/webcord:4.14.0@sha256:618e17f8973374d8918fe04bf291e7952bcf8c471b546fbc7abdaabbf078c422
+    image: linuxserver/webcord:5.0.3@sha256:d88d55e7442a754b625b0bf3bee92f7192653ff796ac271efc41dc41a94dc7ef
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Webcord（LinuxServer.io）
   id: by-roket.linuxserver.webcord
   port_map: '3000'
-  version: 4.14.0
+  version: 5.0.3
   index: /

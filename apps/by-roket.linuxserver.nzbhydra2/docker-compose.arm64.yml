@@ -1,7 +1,7 @@
 name: linuxserver-nzbhydra2
 services:
   nzbhydra2:
-    image: linuxserver/nzbhydra2:9.5.0@sha256:8ef00b0e7f5d7e52123eb2f6dc894f20f656e841c4625602013b5cad00efc817
+    image: linuxserver/nzbhydra2:9.6.0@sha256:dd735dd3340140b747dfc3508d6ff1f3aebca68ebd2e5c52b9ba53e0555fdaac
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Nzbhydra2（LinuxServer.io）
   id: by-roket.linuxserver.nzbhydra2
   port_map: '5076'
-  version: 9.5.0
+  version: 9.6.0
   index: /

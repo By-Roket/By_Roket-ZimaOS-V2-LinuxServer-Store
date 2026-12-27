@@ -1,7 +1,7 @@
 name: linuxserver-wireshark
 services:
   wireshark:
-    image: linuxserver/wireshark:4.6.10@sha256:3132662b013607a2042887ed77dc5df13a291f158118455ddaf751a03628461f
+    image: linuxserver/wireshark:4.6.11@sha256:10d22936c1a596fe78c9d5380829023c917c3fffaea79a1d545e6915b3f0fa4e
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Wireshark（LinuxServer.io）
   id: by-roket.linuxserver.wireshark
   port_map: '80'
-  version: 4.6.10
+  version: 4.6.11
   index: /

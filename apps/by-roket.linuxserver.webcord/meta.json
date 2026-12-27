@@ -12,13 +12,13 @@
   "title": "Webcord (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.webcord",
-  "version": "4.14.0",
+  "version": "5.0.3",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1306324568,
-    "arm64": 1267826882
+    "amd64": 854109854,
+    "arm64": 837497291
   }
 }

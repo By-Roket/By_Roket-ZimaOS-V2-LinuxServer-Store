@@ -1,7 +1,7 @@
 name: linuxserver-joplin
 services:
   joplin:
-    image: linuxserver/joplin:3.7.24@sha256:90dfa1ee65ec61969abbb2bbc8fd672cf0a3e6dc995b49b0cc554b53de9bd8ec
+    image: linuxserver/joplin:3.7.27@sha256:f0bc1929675a80650686395fc8f6ef5a92ff77c8bb24b13384062a49e152b158
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Joplin（LinuxServer.io）
   id: by-roket.linuxserver.joplin
   port_map: '3000'
-  version: 3.7.24
+  version: 3.7.27
   index: /

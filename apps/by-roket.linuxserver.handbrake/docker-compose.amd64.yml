@@ -1,7 +1,7 @@
 name: linuxserver-handbrake
 services:
   handbrake:
-    image: linuxserver/handbrake:1.11.2@sha256:8acec7117fe8756565242611264052e8014b40773dfd3775f5e5bb2c90a3d643
+    image: linuxserver/handbrake:1.12.0@sha256:6b2db8cebb65a0bd686dee5582841f51b852889a86f39bdaae173c5651865f81
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Handbrake（LinuxServer.io）
   id: by-roket.linuxserver.handbrake
   port_map: '3000'
-  version: 1.11.2
+  version: 1.12.0
   index: /

@@ -1,7 +1,7 @@
 name: linuxserver-netbox
 services:
   netbox:
-    image: linuxserver/netbox:4.7.7@sha256:ce1be0e672ec41262d9053aae4558eae6f34d83c3ecad472332f482206f2aba5
+    image: linuxserver/netbox:4.7.8@sha256:a01cd4d302fefbe92c7ded0836db0b5e1d86f68c6418d59f56e689a818b0f277
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -71,5 +71,5 @@ x-casaos:
     zh_TW: Netbox（LinuxServer.io）
   id: by-roket.linuxserver.netbox
   port_map: '8000'
-  version: 4.7.7
+  version: 4.7.8
   index: /

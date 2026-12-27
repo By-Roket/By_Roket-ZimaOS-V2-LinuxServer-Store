@@ -1,7 +1,7 @@
 name: linuxserver-manyfold
 services:
   manyfold:
-    image: linuxserver/manyfold:0.154.4@sha256:6c5227aa5c697fc5e0a1680f5b0320b918c32fef25fdff96a8a8a8325da55762
+    image: linuxserver/manyfold:0.156.0@sha256:b13272350e0d9fe47d455b8f62d8dce461cc514a196919ee8235690c2befac3f
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Manyfold（LinuxServer.io）
   id: by-roket.linuxserver.manyfold
   port_map: '3214'
-  version: 0.154.4
+  version: 0.156.0
   index: /

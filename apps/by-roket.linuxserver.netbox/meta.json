@@ -12,13 +12,13 @@
   "title": "Netbox (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.netbox",
-  "version": "4.7.7",
+  "version": "4.7.8",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 137364374,
-    "arm64": 136881070
+    "amd64": 138132201,
+    "arm64": 137604347
   }
 }

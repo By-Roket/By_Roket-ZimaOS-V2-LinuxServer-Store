@@ -12,13 +12,13 @@
   "title": "Kali linux (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.kali-linux",
-  "version": "version-0a9b4799",
+  "version": "version-0e11b34f",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 4401243809,
-    "arm64": 3629853952
+    "amd64": 4400362501,
+    "arm64": 3629455558
   }
 }

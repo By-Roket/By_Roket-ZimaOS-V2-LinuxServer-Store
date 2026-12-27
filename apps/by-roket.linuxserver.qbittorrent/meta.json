@@ -12,13 +12,13 @@
   "title": "Qbittorrent (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.qbittorrent",
-  "version": "5.3.1",
+  "version": "5.3.2",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 103153726,
-    "arm64": 101711992
+    "amd64": 103746660,
+    "arm64": 102234490
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-radarr
 services:
   radarr:
-    image: linuxserver/radarr:7.0.3@sha256:ff1b1f21a200e19f52017bd1544031143715b1ab262b823a9dcb916a71da0956
+    image: linuxserver/radarr:7.1.2@sha256:ae236db5ccc0eff99423ec53f518489f95171d1153cfdc7c2c963692d2f2554a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Radarr（LinuxServer.io）
   id: by-roket.linuxserver.radarr
   port_map: '7878'
-  version: 7.0.3
+  version: 7.1.2
   index: /

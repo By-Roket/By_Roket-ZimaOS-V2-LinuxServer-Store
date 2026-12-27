@@ -11,12 +11,12 @@
   "title": "Handbrake (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.handbrake",
-  "version": "1.11.2",
+  "version": "1.12.0",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1286109344
+    "amd64": 1035766419
   }
 }
