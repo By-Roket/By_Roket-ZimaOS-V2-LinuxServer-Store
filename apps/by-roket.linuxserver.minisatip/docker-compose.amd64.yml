@@ -1,7 +1,7 @@
 name: linuxserver-minisatip
 services:
   minisatip:
-    image: linuxserver/minisatip:2.0.242@sha256:cdd9c3ccab2cd385e3634fae4f4a66d7eced1f8183b3d9a31857070bf499b180
+    image: linuxserver/minisatip:2.0.244@sha256:280b7f99b3fba6df84692a588954a44d65d109e1a83d755259f37c1ac19b00a5
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,6 +55,6 @@ x-casaos:
     zh_CN: Minisatip（LinuxServer.io）
     zh_TW: Minisatip（LinuxServer.io）
   id: by-roket.linuxserver.minisatip
-  version: 2.0.242
+  version: 2.0.244
   index: /
   port_map: '8875'

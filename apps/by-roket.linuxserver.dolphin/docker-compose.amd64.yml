@@ -1,7 +1,7 @@
 name: linuxserver-dolphin
 services:
   dolphin:
-    image: linuxserver/dolphin:version-2609b@sha256:599b43aa3b9a4e95a94aa5331bfbbf161f1a9b5fa87aa85b2199864d79671a73
+    image: linuxserver/dolphin:version-2612@sha256:2c79ca824e2977eb4687fa2530fa261148650b3a555ea246fc8e1e4db8c9d868
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Dolphin（LinuxServer.io）
   id: by-roket.linuxserver.dolphin
   port_map: '3000'
-  version: version-2609b
+  version: version-2612
   index: /

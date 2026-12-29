@@ -1,7 +1,7 @@
 name: linuxserver-modmanager
 services:
   modmanager:
-    image: linuxserver/modmanager:version-5650090e@sha256:45e9fd0112718381527e7e0b7ccd1c77d795ac7d1a172b575d70118cdfdda866
+    image: linuxserver/modmanager:version-c895b1ad@sha256:745b70b4aff6609707f6602c65f6a1ac13958992273c440d19110df2323ba1f4
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Modmanager（LinuxServer.io）
   id: by-roket.linuxserver.modmanager
   port_map: '80'
-  version: version-5650090e
+  version: version-c895b1ad
   index: /

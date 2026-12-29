@@ -12,13 +12,13 @@
   "title": "Orcaslicer (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.orcaslicer",
-  "version": "2.5.4",
+  "version": "2.5.5",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 1377589853,
-    "arm64": 1322885851
+    "amd64": 1380260586,
+    "arm64": 1325574491
   }
 }

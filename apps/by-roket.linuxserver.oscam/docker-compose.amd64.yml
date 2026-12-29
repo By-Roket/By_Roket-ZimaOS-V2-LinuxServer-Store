@@ -1,7 +1,7 @@
 name: linuxserver-oscam
 services:
   oscam:
-    image: linuxserver/oscam:version-12091@sha256:8b06ffa6c226820be1b92e50a4f7453f64ff328fe5541ded9db04e2a642e7980
+    image: linuxserver/oscam:version-12098@sha256:2167afef30cd355e21d71bd001c7bd63db3a017157bdce6967e7a3913e9a2b5a
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Oscam（LinuxServer.io）
   id: by-roket.linuxserver.oscam
   port_map: '8888'
-  version: version-12091
+  version: version-12098
   index: /

@@ -12,13 +12,13 @@
   "title": "Wikijs (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.wikijs",
-  "version": "2.5.317",
+  "version": "2.5.318",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 143419708,
-    "arm64": 143747170
+    "amd64": 143218050,
+    "arm64": 143517359
   }
 }
