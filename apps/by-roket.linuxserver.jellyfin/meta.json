@@ -12,13 +12,13 @@
   "title": "Jellyfin (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.jellyfin",
-  "version": "12.4ubu2604-ls65",
+  "version": "12.4ubu2604-ls66",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 357209048,
-    "arm64": 319319358
+    "amd64": 354698086,
+    "arm64": 316839783
   }
 }

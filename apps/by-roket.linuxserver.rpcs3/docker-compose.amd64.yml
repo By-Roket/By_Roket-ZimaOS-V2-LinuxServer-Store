@@ -1,7 +1,7 @@
 name: linuxserver-rpcs3
 services:
   rpcs3:
-    image: linuxserver/rpcs3:version-build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b@sha256:deb7a57546b07f7b60fe642ce0959b9921500b88fcd99d7526c4bd15c487d7a9
+    image: linuxserver/rpcs3:version-build-d9d454d8729123b41ebe0115932b9f1fab88e6e1@sha256:1049fbc2136d306d2a67c3cf2e173b04b140d44e3c157b0324e008f81e3eeed4
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Rpcs3（LinuxServer.io）
   id: by-roket.linuxserver.rpcs3
   port_map: '3000'
-  version: version-build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b
+  version: version-build-d9d454d8729123b41ebe0115932b9f1fab88e6e1
   index: /

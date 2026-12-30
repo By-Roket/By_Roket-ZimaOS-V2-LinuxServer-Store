@@ -1,7 +1,7 @@
 name: linuxserver-kali-linux
 services:
   kali-linux:
-    image: linuxserver/kali-linux:version-0e11b34f@sha256:4a9cc8139292c9cf64975597c838f8102a8a49c625fc59a613a36cc063d11865
+    image: linuxserver/kali-linux:version-2a26b06c@sha256:816395a0586fcc59137bc3662e191884a10d8fb18043f1cc40b113a757ceee08
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Kali linux（LinuxServer.io）
   id: by-roket.linuxserver.kali-linux
   port_map: '3000'
-  version: version-0e11b34f
+  version: version-2a26b06c
   index: /
