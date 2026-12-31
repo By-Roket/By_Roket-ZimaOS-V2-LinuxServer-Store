@@ -1,7 +1,7 @@
 name: linuxserver-sabnzbd
 services:
   sabnzbd:
-    image: linuxserver/sabnzbd:5.2.1-unstable@sha256:70bc01d0cb5ec5d27632a0c4debdfc84474aac8407c08e142598270e50ec15b4
+    image: linuxserver/sabnzbd:5.2.1@sha256:579ad79c7fe287b3bbf6f96dce49024ce54191ed5141d5ee389a0f4a8075a833
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -55,5 +55,5 @@ x-casaos:
     zh_TW: Sabnzbd（LinuxServer.io）
   id: by-roket.linuxserver.sabnzbd
   port_map: '8080'
-  version: 5.2.1-unstable
+  version: 5.2.1
   index: /

@@ -12,13 +12,13 @@
   "title": "Sealskin (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.sealskin",
-  "version": "0.5.3",
+  "version": "0.6.1",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 94557471,
-    "arm64": 92824366
+    "amd64": 83146311,
+    "arm64": 78974017
   }
 }
