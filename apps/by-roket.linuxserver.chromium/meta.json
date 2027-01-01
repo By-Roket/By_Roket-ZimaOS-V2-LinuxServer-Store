@@ -12,13 +12,13 @@
   "title": "Chromium (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.chromium",
-  "version": "version-3444baf2",
+  "version": "version-fc9708db",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 725414867,
-    "arm64": 705955659
+    "amd64": 725414255,
+    "arm64": 705960405
   }
 }

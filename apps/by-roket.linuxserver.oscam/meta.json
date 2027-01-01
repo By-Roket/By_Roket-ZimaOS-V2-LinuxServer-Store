@@ -12,13 +12,13 @@
   "title": "Oscam (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.oscam",
-  "version": "version-12099",
+  "version": "version-12100",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 21588228,
-    "arm64": 22450065
+    "amd64": 22014045,
+    "arm64": 22881024
   }
 }

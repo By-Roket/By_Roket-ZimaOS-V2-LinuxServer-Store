@@ -12,13 +12,13 @@
   "title": "Speedtest tracker (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.speedtest-tracker",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "categories": [
     "networking"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 66700383,
-    "arm64": 67270886
+    "amd64": 66704051,
+    "arm64": 67275831
   }
 }

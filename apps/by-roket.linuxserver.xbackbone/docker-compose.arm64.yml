@@ -1,7 +1,7 @@
 name: linuxserver-xbackbone
 services:
   xbackbone:
-    image: linuxserver/xbackbone:3.8.2@sha256:6148d070ecdc5a3b4eb660a7db85600951e1cc6981d723062d9c791d684d7169
+    image: linuxserver/xbackbone:3.8.4@sha256:f81c1693edaa03945dff3e52aa1dc645f06c833f5f800944f96b852db7444783
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Xbackbone（LinuxServer.io）
   id: by-roket.linuxserver.xbackbone
   port_map: '80'
-  version: 3.8.2
+  version: 3.8.4
   index: /

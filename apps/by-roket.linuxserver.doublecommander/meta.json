@@ -12,13 +12,13 @@
   "title": "Doublecommander (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.doublecommander",
-  "version": "version-0a12d9b0",
+  "version": "version-3881a86a",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 574455073,
-    "arm64": 550083852
+    "amd64": 574454533,
+    "arm64": 550088625
   }
 }

@@ -1,7 +1,7 @@
 name: linuxserver-apprise-api
 services:
   apprise-api:
-    image: linuxserver/apprise-api:2.4.0@sha256:14a4daed45f0b221282c75b8b238fcf60b9d92e6060b8fda1536243db3691a36
+    image: linuxserver/apprise-api:2.5.0@sha256:fd68181a5726ef94531f0d38db673cf4d4e84e1fb87d022aa685e7bb2be595e0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -53,5 +53,5 @@ x-casaos:
     zh_TW: Apprise api（LinuxServer.io）
   id: by-roket.linuxserver.apprise-api
   port_map: '8000'
-  version: 2.4.0
+  version: 2.5.0
   index: /
