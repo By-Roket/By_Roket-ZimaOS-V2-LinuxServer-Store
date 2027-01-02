@@ -1,7 +1,7 @@
 name: linuxserver-ngircd
 services:
   ngircd:
-    image: linuxserver/ngircd:version-27-r1
+    image: linuxserver/ngircd:version-28-r0
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -316,5 +316,5 @@ x-casaos:
   category: Social
   id: by-roket.linuxserver.ngircd
   port_map: '6667'
-  version: version-27-r1
+  version: version-28-r0
   index: /
