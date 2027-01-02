@@ -1,7 +1,7 @@
 name: linuxserver-calibre
 services:
   calibre:
-    image: linuxserver/calibre:9.21.0@sha256:55609fc1f5ccd1d0846fc63b0a403c5188e9670020256d4c7ee8b7eb7c3b3cce
+    image: linuxserver/calibre:9.22.0@sha256:f031bcf1ab3bb927f360399cb80165d9ecff5f29b56965006b45963d9069f001
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -57,5 +57,5 @@ x-casaos:
     zh_TW: Calibre（LinuxServer.io）
   id: by-roket.linuxserver.calibre
   port_map: '8080'
-  version: 9.21.0
+  version: 9.22.0
   index: /

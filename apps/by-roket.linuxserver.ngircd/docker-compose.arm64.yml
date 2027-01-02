@@ -1,7 +1,7 @@
 name: linuxserver-ngircd
 services:
   ngircd:
-    image: linuxserver/ngircd:version-27-r1@sha256:4b6b78d31bedf9b7039cf0b06fe885ca8b772cc028e3cc87ff6e99506c316cf3
+    image: linuxserver/ngircd:version-28-r0@sha256:00fca63179886fbb9625a30107daf9f32edc4d1145c393caf9f49edd79dba7f1
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -49,5 +49,5 @@ x-casaos:
     zh_TW: Ngircd（LinuxServer.io）
   id: by-roket.linuxserver.ngircd
   port_map: '6667'
-  version: version-27-r1
+  version: version-28-r0
   index: /

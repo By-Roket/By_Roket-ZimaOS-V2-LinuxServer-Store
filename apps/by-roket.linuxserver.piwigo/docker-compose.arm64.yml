@@ -1,7 +1,7 @@
 name: linuxserver-piwigo
 services:
   piwigo:
-    image: linuxserver/piwigo:16.5.0@sha256:356374b1652156b8de883892e6499dff0a7a0e1975d792ea0affd4e095f4b1bf
+    image: linuxserver/piwigo:17.0.0@sha256:d50ff3bfa2402d7a20dbe5e561f6a9cb495045dd2078c7b373e082884371c867
     restart: unless-stopped
     environment:
       PUID: $PUID
@@ -52,5 +52,5 @@ x-casaos:
     zh_TW: Piwigo（LinuxServer.io）
   id: by-roket.linuxserver.piwigo
   port_map: '80'
-  version: 16.5.0
+  version: 17.0.0
   index: /

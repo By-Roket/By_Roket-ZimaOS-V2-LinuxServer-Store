@@ -12,13 +12,13 @@
   "title": "Hishtory server (LinuxServer.io)",
   "base_url": "https://by-roket.github.io/By_Roket-ZimaOS-V2-LinuxServer-Store",
   "id": "by-roket.linuxserver.hishtory-server",
-  "version": "0.335.20261225",
+  "version": "0.335.20270101",
   "categories": [
     "others"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 50012026,
-    "arm64": 48520885
+    "amd64": 50013254,
+    "arm64": 48522419
   }
 }
